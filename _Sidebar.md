@@ -61,3 +61,11 @@
 <ul>
   <li>Typescript</li>
 </ul>
+<h2>🌴 멘토링</h2>
+<ul>
+  <li></li>
+</ul>
+<h2>🥕 데일리 스크럼</h2>
+<ul>
+  <li></li>
+</ul>
