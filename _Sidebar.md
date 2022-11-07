@@ -7,7 +7,7 @@
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EA%B7%9C%EC%B9%99">우리팀 규칙</a>
     </li>
     <li>
-      <a href="">우리팀 컨벤션</a>
+      <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">우리팀 컨벤션</a>
     </li>
   </ul>
 <h2>📌 프로젝트</h2>
