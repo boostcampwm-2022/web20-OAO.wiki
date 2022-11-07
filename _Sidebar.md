@@ -57,4 +57,7 @@
     </li>
   </ul>
 </details>
-
+<h2>📖 Study</h2>
+<ul>
+  <li>Typescript</li>
+</ul>
