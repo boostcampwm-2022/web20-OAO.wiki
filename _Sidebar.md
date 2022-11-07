@@ -69,3 +69,9 @@
 <ul>
   <li></li>
 </ul>
+<h2> 임시 데일리 개인 회고</h2>
+<ul>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-vita500.wiki.git">1주차</a>
+  </li>
+</ul>
