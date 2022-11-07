@@ -31,7 +31,7 @@
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a>
     </li>
   </ul>
-<h2>🖥 개발 진행 과정</h2>
+<h2>🖥 개발 의사 결정</h2>
 <ul>
   <li></li>
 </ul>
