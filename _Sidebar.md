@@ -16,6 +16,12 @@
       <a href="">기획서</a>
     </li>
     <li>
+      <a href="">테크스펙</a>
+    </li>
+    <li>
+      <a href="">백로그</a>
+    </li>
+    <li>
       <a href="">API</a>
     </li>
     <li>
