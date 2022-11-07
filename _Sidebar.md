@@ -1,7 +1,7 @@
 <h2>💊 비타500</h2>
   <ul>
     <li>
-      <a href="">우리팀 소개</a>
+      <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EC%86%8C%EA%B0%9C">우리팀 소개</a>
     </li>
     <li>
       <a href="">우리팀 규칙</a>
