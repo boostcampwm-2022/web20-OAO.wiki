@@ -13,7 +13,7 @@
 <h2>📌 프로젝트</h2>
   <ul>
     <li>
-      <a href="https://www.figma.com/file/jzgVorFWXGvgOdbnQm95gV/vita500_Ideation?node-id=0%3A1">아이디어 회의</a>
+      <a href="">아이디어 회의</a>
     </li>
     <li>
       <a href="">기획서</a>
