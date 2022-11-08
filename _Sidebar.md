@@ -13,7 +13,7 @@
 <h2>📌 프로젝트</h2>
   <ul>
     <li>
-      <a href="">아이디어 회의</a>
+      <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98">아이디어 회의</a>
     </li>
     <li>
       <a href="">기획서</a>
