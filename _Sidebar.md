@@ -66,7 +66,7 @@
 </ul>
 <h2>🌴 멘토링</h2>
 <ul>
-  <li></li>
+  <li><a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
 </ul>
 <h2>🥕 데일리 스크럼</h2>
 <ul>
