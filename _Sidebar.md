@@ -19,7 +19,7 @@
       <a href="">기획서</a>
     </li>
     <li>
-      <a href="">테크스펙</a>
+      <a href="https://www.notion.so/Tech-Spec-Template-ebd302c94ab14fc58df9be7177825b63">테크스펙</a>
     </li>
     <li>
       <a href="">백로그</a>
