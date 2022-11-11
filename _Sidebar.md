@@ -83,6 +83,6 @@
 <h2>🐥 주간 회고</h2>
 <ul>
   <li>
-    <a href="">1주차</a>
+    <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">1주차</a>
   </li>
 </ul>
