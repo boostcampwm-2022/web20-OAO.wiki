@@ -9,6 +9,9 @@
     <li>
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">우리팀 컨벤션</a>
     </li>
+    <li>
+      <a href="https://windy-armchair-4e7.notion.site/500-58d81f4f11da40f0a3631b09cac6d368">우리팀 노션</a>
+    </li>
   </ul>
 <h2>📌 프로젝트</h2>
   <ul>
@@ -19,7 +22,7 @@
       <a href="">기획서</a>
     </li>
     <li>
-      <a href="https://www.notion.so/Tech-Spec-Template-ebd302c94ab14fc58df9be7177825b63">테크스펙</a>
+      <a href="https://windy-armchair-4e7.notion.site/Tech-Spec-e9152d8e1700425b956e10c2141b2e89">테크스펙</a>
     </li>
     <li>
       <a href="">백로그</a>
