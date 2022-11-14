@@ -12,6 +12,9 @@
     <li>
       <a href="https://windy-armchair-4e7.notion.site/500-58d81f4f11da40f0a3631b09cac6d368">우리팀 노션</a>
     </li>
+    <li>
+      <a href="">개발 규칙 가이드</a>
+    </li>
   </ul>
 <h2>📌 프로젝트</h2>
   <ul>
