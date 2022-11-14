@@ -1,5 +1,3 @@
-# OaO 환경설정 A to Z
-
 ## 선행학습자료
 ### Package Manager
 - Yarn
