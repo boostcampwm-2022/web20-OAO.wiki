@@ -91,6 +91,9 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">1주차</a>
   </li>
+<li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">1주차</a>
+  </li>
 </ul>
 <h2>🐥 주간 회고</h2>
 <ul>
