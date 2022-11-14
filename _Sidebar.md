@@ -48,6 +48,14 @@
   <li></li>
 </ul>
 
+<h2>🐾 개발 일지</h2>
+<ul>
+  <li>
+    <a href="">OaO 환경설정 A to Z</a>
+  </li>
+  <li></li>
+</ul>
+
 <h2>🔥 Trouble-Shooting</h2>
 <details>
   <summary>
