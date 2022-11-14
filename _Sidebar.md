@@ -28,6 +28,9 @@
       <a href="https://windy-armchair-4e7.notion.site/Tech-Spec-e9152d8e1700425b956e10c2141b2e89">테크스펙</a>
     </li>
     <li>
+      <a href="">기술스택</a>
+    </li>
+    <li>
       <a href="">백로그</a>
     </li>
     <li>
