@@ -51,7 +51,7 @@
 <h2>🐾 개발 일지</h2>
 <ul>
   <li>
-    <a href="">OaO 환경설정 A to Z</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/OaO-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95-A-to-Z">OaO 환경설정 A to Z</a>
   </li>
   <li></li>
 </ul>
