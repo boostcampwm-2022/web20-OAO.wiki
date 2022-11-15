@@ -53,7 +53,9 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/OaO-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95-A-to-Z">OaO 환경설정 A to Z</a>
   </li>
-  <li></li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Windows%EC%99%80-MacOS-%ED%99%94%ED%95%B4%EC%8B%9C%ED%82%A4%EA%B8%B0">Windows와 MacOS 화해시키기</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
