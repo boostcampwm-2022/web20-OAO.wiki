@@ -1,3 +1,5 @@
+[개발 환경 설정 notion](https://windy-armchair-4e7.notion.site/3d6913f269e74b458cf4cedfa976ff93)
+
 # 💡 React-Typescript 프로젝트 생성
 
 ```bash
