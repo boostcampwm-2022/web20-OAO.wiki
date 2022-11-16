@@ -16,5 +16,5 @@
         - 그 외에 Github에 API 요청을 통해 Github Project 관련 작업을 수행할 수 있음. ([단, Github Project의 경우 GraphQL 쿼리만을 제공](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-api-to-manage-projects))
 1. Github Issue의 task list 기능으로 Issue 신규 생성 시, Issue template를 사용할 수 없음.
 
-
+### 그 외 참고자료
 [참고](https://www.cloudwithchris.com/blog/automate-adding-gh-issues-projects-beta/)
