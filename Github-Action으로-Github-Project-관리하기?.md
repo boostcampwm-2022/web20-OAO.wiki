@@ -1,0 +1,1 @@
+[참고](https://www.cloudwithchris.com/blog/automate-adding-gh-issues-projects-beta/)
