@@ -4,7 +4,7 @@
 # 고민
 ## TDD를 적용 범위는 어떻게 정할까?
 - `Todo 정렬 알고리즘`에만 적용하자!
-- <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+- <google-sheets-html-origin>
 
 Category | Type | Task | Description
 -- | -- | -- | --
