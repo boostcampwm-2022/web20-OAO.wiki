@@ -2,7 +2,7 @@
 
 
 # 고민
-## TDD를 적용 범위는 어떻게 정할까?
+## 1. TDD를 적용 범위는 어떻게 정할까?
 ### 기본 정렬 알고리즘
 - `기본 정렬 알고리즘`에만 적용하자!
 - 정렬조건 당 function 1개 선언을 가정하고, `function 하나 당 하나의 테스트 케이스`를 만든다.
@@ -29,6 +29,10 @@ Category | Type | Task | Description
 알고리즘 | 복합 | DELETE + 순서관계 | Imminent Todo List가 비어있고, Distant Todo List의 Todo가 2개 이상일 때 Active Todo를 제거하면 다음 Todo가 Active된다.
 
 
-- Test Code 작성 후 하나씩 돌리면서 성공 100%되게끔 만들자
+### 진행 방식
+- Test Code 작성 후 성공 100%되게끔 만들자 
+- 처음에는 100% fail
+- 한 항목씩 `success`를 늘려나가자구!
 
-### 테스트 코드 작성은 어떤 방식으로 할 것인가?
+## 2. 테스트 코드 작성은 어떤 방식으로 할 것인가?
+
