@@ -35,4 +35,22 @@ Category | Type | Task | Description
 - 한 항목씩 `success`를 늘려나가자구!
 
 ## 2. 테스트 코드 작성은 어떤 방식으로 할 것인가?
+### 1) TodoList Class 먼저 선언 후 테스트
+```
+class TodoList {
+  sort() {}
+  update() {}
+  push() {}
+  pop() {}
+}
+```
 
+### 2) 기능 당 함수 하나씩 선언 후 테스트
+```
+const MANAGE_TODOLIST = {
+  sort : () => {},
+  update : () => {},
+  push : () => {},
+  pop : () => {},
+};
+```
