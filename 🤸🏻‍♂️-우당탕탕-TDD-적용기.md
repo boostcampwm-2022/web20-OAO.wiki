@@ -6,6 +6,7 @@
 - `Todo 정렬 알고리즘`에만 적용하자!
 - 기능 당 function 1개 선언을 가정하고, function 하나 당 테스트 케이스를 하나씩 만든다.
 <google-sheets-html-origin>
+
 Category | Type | Task | Description
 -- | -- | -- | --
 알고리즘(TDD) | 기본 정렬 테스트 | Imminence 정렬 | 다른 조건이 모두 동일하다면, Imminent Todo가 Active된다.
