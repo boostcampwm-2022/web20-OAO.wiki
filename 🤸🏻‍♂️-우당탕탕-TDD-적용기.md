@@ -146,6 +146,7 @@ _2. 정말 함수형 프로그래밍같다(?)_
 #### 단점
 1. 체이닝이 불가능하다. (확장성에 불리할 수 있다.)
 2. 매번 todoList를 parameter로 넘겨야 한다.
+3. (능 추가) interface간 연관관계가 있다면 관리가 어려워진다. (`sortTodoList(todoList: TodoList)`가 `todoCompare(todo: Todo)`를 활용한다면, `sortTodoList`가 선언되는 모듈에서는 `TodoList`, `Todo`, `todoCompare`를 각각 import해야만 한다... (class method 방식은 `TodoList`와 `Todo` 모듈만이 존재))
 
 ## 추가로 논의했던 내용들
 ### FP와 OOP는 서로 배척하는 개념이 아니다.
