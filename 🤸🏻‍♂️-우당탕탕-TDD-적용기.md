@@ -67,7 +67,7 @@ setTodoList(prevTodoList => {
 expect(new TodoList([todo2, todo3, todo1]).sort()).toEqual(new TodoList([todo1, todo2, todo3])); //..? 확실하진 않음
 ```
 ### 2) 기능 당 함수 하나씩 선언 후 테스트
-```
+```js
 const MANAGE_TODOLIST = {
   sort : () => {},
   update : () => {},
