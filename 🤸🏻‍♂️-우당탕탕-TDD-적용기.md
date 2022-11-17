@@ -44,19 +44,54 @@ Category | Type | Task | Description
 
 ### 1) TodoList Class 먼저 선언 후 테스트
 ```js
+interface Todo {
+  id: string;
+  importance: number;
+}
 class TodoList {
-  sort() {}
-  update() {}
-  push() {}
-  pop() {}
+  todoList: Array<Todo>;
+
+  constructor(initialTodoList: Array<Todo>) {
+    this.todoList = initialTodoList;
+  }
+
+  sort(): TodoList {
+    const todoList = [...this.todoList];
+    return new TodoList(
+      todoList.sort((x, y) => {
+        return x.importance - y.importance;
+      }),
+    );
+  }
 }
 
-const [todoList, setTodoList] = useState(new TodoList());
+const todo1: Todo = {
+  id: 'id',
+  importance: 3,
+};
 
-// sort 진행 시
-setTodoList(prevTodoList => {
-  return prevTodoList.sort();
-});
+const todo2: Todo = {
+  id: 'id',
+  importance: 2,
+};
+
+function App() {
+  const [todoList, setTodoList] = useState(new TodoList([todo1, todo2]));
+
+  useEffect(() => {
+    // sort 진행 시
+    setTodoList((prevTodoList: TodoList) => {
+      return prevTodoList.sort();
+    });
+  }, []);
+
+  return (
+    <div>
+      Hello World!
+    </div>
+  );
+}
+
 ```
 #### 장점
 1. 함수 import를 줄일 수 있다. 
