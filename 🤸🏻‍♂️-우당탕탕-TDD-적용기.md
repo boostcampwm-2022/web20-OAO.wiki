@@ -69,9 +69,8 @@ class TodoList {
   }
 
   sort(): TodoList {
-    const todoList = [...this.todoList];
     return new TodoList(
-      todoList.sort((x, y) => {
+      [...this.todoList].sort((x, y) => {
         return x.importance - y.importance;
       }),
     );
