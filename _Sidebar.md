@@ -59,6 +59,9 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Project-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0%3F">Github Project 똑똑하게 관리하기</a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Project-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0%3F">우당탕탕 TDD 적용기</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
