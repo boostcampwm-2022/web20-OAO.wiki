@@ -41,13 +41,26 @@ Category | Type | Task | Description
 - 공통 전제
   1. **전체 Todo List는 State로 관리한다.**
   2. 모든 function은 원본 데이터를 수정하지 않도록 작성한다. (불변성 준수)
-
-### 1) TodoList Class 먼저 선언 후 테스트
-```js
+- 공통 코드
+```ts
 interface Todo {
   id: string;
   importance: number;
 }
+
+const todo1: Todo = {
+  id: 'id',
+  importance: 3,
+};
+
+const todo2: Todo = {
+  id: 'id',
+  importance: 2,
+};
+```
+### 1) TodoList Class 먼저 선언 후 테스트
+
+```ts
 class TodoList {
   todoList: Array<Todo>;
 
@@ -64,16 +77,6 @@ class TodoList {
     );
   }
 }
-
-const todo1: Todo = {
-  id: 'id',
-  importance: 3,
-};
-
-const todo2: Todo = {
-  id: 'id',
-  importance: 2,
-};
 
 function App() {
   const [todoList, setTodoList] = useState(new TodoList([todo1, todo2]));
@@ -110,21 +113,29 @@ expect(new TodoList([todo2, todo3, todo1]).sort()).toEqual(new TodoList([todo1, 
 
 
 ### 2) 기능 당 함수 하나씩 선언 후 테스트
-```js
+```ts
 const MANAGE_TODOLIST = {
-  sort : () => {},
-  update : () => {},
-  push : () => {},
-  pop : () => {},
+  sort: (initialTodoList: Array<Todo>) => {
+    return [...initialTodoList].sort((x, y) => {
+      return x.importance - y.importance;
+    });
+  },
 };
 
-const [todoList, setTodoList] = useState(new TodoList());
-
-// sort 진행 시
-setTodoList(prevTodoList => {
-  return MANAGE_TODOLIST.sort(todoList);
-});
-
+function App() {
+  const [todoList, setTodoList] = useState([todo1, todo2]);
+  useEffect(() => {
+    // sort 진행 시
+    setTodoList((prevTodoList: Array<Todo>) => {
+      return MANAGE_TODOLIST.sort(prevTodoList);
+    });
+  }, []);
+  return (
+    <div>
+      Hello World!
+    </div>
+  );
+}
 ```
 #### 장점
 1. 테스트 코드/데이터가 단순하다. (단순 배열로 테스트 데이터를 구성할 수 있다.)
