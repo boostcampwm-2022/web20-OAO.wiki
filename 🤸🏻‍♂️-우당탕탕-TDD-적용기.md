@@ -66,6 +66,11 @@ setTodoList(prevTodoList => {
 ```js
 expect(new TodoList([todo2, todo3, todo1]).sort()).toEqual(new TodoList([todo1, todo2, todo3])); //..? 확실하진 않음
 ```
+
+#### 장단을 파악하기 어려운 부분
+- todoList를 관리하는 함수들(sort, update 등)이 class 내에 선언되어 있으므로 강결합인 건 아닌지 고민된다. (?)
+
+
 ### 2) 기능 당 함수 하나씩 선언 후 테스트
 ```js
 const MANAGE_TODOLIST = {
@@ -93,3 +98,8 @@ _2. 정말 함수형 프로그래밍같다(?)_
 #### 단점
 1. 체이닝이 불가능하다. (확장성에 불리할 수 있다.)
 2. 매번 todoList를 parameter로 넘겨야 한다.
+
+## 추가로 논의했던 내용들
+### FP와 OOP는 서로 배척하는 개념이 아니다.
+- 앞서 논의했던 class로 관리하는 TodoList 역시 내부 함수를 순수함수로 작성하면 FP + OOP의 장점을 모두 누릴 수 있을 것이다.
+
