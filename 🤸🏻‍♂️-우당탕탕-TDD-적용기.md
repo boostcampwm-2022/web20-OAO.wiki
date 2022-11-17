@@ -35,16 +35,37 @@ Category | Type | Task | Description
 - 한 항목씩 `success`를 늘려나가자구!
 
 ## 2. 테스트 코드 작성은 어떤 방식으로 할 것인가?
+- 공통 전제
+  1. **전체 Todo List는 State로 관리한다.**
+  2. 모든 function은 원본 데이터를 수정하지 않도록 작성한다. (불변성 준수)
+
 ### 1) TodoList Class 먼저 선언 후 테스트
-```
+```js
 class TodoList {
   sort() {}
   update() {}
   push() {}
   pop() {}
 }
-```
 
+const [todoList, setTodoList] = useState(new TodoList());
+
+// sort 진행 시
+setTodoList(prevTodoList => {
+  return prevTodoList.sort();
+});
+```
+#### 장점
+1. 함수 import를 줄일 수 있다. 
+2. `todoList.pop().sort();` 와 같이 체이닝하여 사용할 수 있다.
+3. todoList라는 parameter를 매번 넘기지 않아도 된다.
+
+#### 단점
+1. 미리 선언해두었다가 클래스의 구조가 변경되면 다시 선언해야 할 수 있다.
+2. 테스트 시 복잡할 수 있다.
+```js
+expect(new TodoList([todo2, todo3, todo1]).sort()).toEqual(new TodoList([todo1, todo2, todo3])); //..? 확실하진 않음
+```
 ### 2) 기능 당 함수 하나씩 선언 후 테스트
 ```
 const MANAGE_TODOLIST = {
@@ -53,4 +74,22 @@ const MANAGE_TODOLIST = {
   push : () => {},
   pop : () => {},
 };
+
+const [todoList, setTodoList] = useState(new TodoList());
+
+// sort 진행 시
+setTodoList(prevTodoList => {
+  return MANAGE_TODOLIST.sort(todoList);
+});
+
 ```
+#### 장점
+1. 테스트 코드/데이터가 단순하다. (단순 배열로 테스트 데이터를 구성할 수 있다.)
+```js
+expect(sort([todo2, todo3, todo1])).toEqual([todo1, todo2, todo3]);
+```
+_2. 정말 함수형 프로그래밍같다(?)_
+
+#### 단점
+1. 체이닝이 불가능하다. (확장성에 불리할 수 있다.)
+2. 매번 todoList를 parameter로 넘겨야 한다.
