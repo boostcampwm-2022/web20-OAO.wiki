@@ -14,6 +14,8 @@ Category | Type | Task | Description
 알고리즘(TDD) | 기본 정렬 테스트 | EDF 정렬 | 다른 조건이 모두 동일하고, Deadline이 빠른 Todo가 Active된다.
 
 - 복합적인 상황의 경우, 정렬 함수가 제대로 호출되었는지 수준으로만 테스트케이스를 작성한다.
+  - 복합적인 상황이란, 동적인 변화가 생겼을 때 정렬 기준에 맞게 정렬이 올바르게 적용되었는지 확인하는 작업이다.
+  - 이 경우, 정렬 함수가 올바르게 설계되었다면 큰 이상이 없을 것으로 판단되므로, 제한적으로 함수가 호출되었는지 확인하는 수준으로 테스트한다.
 <google-sheets-html-origin>
 
 Category | Type | Task | Description
