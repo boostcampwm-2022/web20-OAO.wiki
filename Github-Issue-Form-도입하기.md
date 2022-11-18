@@ -1,6 +1,4 @@
-## 아름다운 Github Issue를 만들어보자
-
-**↓↓↓↓↓↓↓↓↓ 오늘의 목표 ↓↓↓↓↓↓↓↓↓**
+## 오늘의 목표
 
 ![image](https://user-images.githubusercontent.com/13706388/202630937-9ecf22a5-1fbe-4abf-88c1-51fdf1164022.png)
 
