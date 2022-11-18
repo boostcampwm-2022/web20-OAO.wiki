@@ -57,6 +57,9 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Windows%EC%99%80-MacOS-%ED%99%94%ED%95%B4%EC%8B%9C%ED%82%A4%EA%B8%B0">Windows와 MacOS 화해시키기</a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Issue-Form-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0">Github Issue Form 도입하기</a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Project-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0%3F">Github Project 똑똑하게 관리하기</a>
   </li>
   <li>
