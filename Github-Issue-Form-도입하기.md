@@ -2,6 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/13706388/202630937-9ecf22a5-1fbe-4abf-88c1-51fdf1164022.png)
 
+## Github Issue
 Github Issue를 작성하려다 보면, 너무 자유로운 형식에 당황스럽달까... 막막한 경우도 있고, 
 폼을 일정하게 맞추고 싶은 경우가 생기곤 한다. 이슈를 열어보는 사람 입장에서도, 이슈의 양식이 자유로우면 여러 이슈를 일관되게 관리하기도 어렵고, 필요 없는 정보나 잘못된 정보가 담긴 이슈가 발행되기도 해서 불편함이 많다. <br>
 하지만 Github Issue Form을 활용하면 원하는 정보들을 Input Field로 각각 구분하고, 
