@@ -31,7 +31,7 @@
       <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술스택</a>
     </li>
     <li>
-      <a href="">백로그</a>
+      <a href="https://docs.google.com/spreadsheets/d/1IsMoLRbD9a499RHvGCJFB5nYUGpIubCbo0_lI6JONGU/edit#gid=0">백로그</a>
     </li>
     <li>
       <a href="">API</a>
