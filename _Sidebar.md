@@ -22,7 +22,7 @@
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98">아이디어 회의</a>
     </li>
     <li>
-      <a href="">기획서</a>
+      <a href="https://www.figma.com/file/wtIpSR0NorZtFOSvnAspij/OaO-Design?node-id=0%3A1&t=vd9agBoMggkRdpU4-1">디자인</a>
     </li>
     <li>
       <a href="https://windy-armchair-4e7.notion.site/Tech-Spec-e9152d8e1700425b956e10c2141b2e89">테크스펙</a>
