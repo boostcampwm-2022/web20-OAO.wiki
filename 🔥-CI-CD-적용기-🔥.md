@@ -15,7 +15,9 @@ codecov는 PR Review를 진행할 때마다 해당 PR이 code coverage를 100% �
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/97649363/202974860-3805ec29-21bf-4b39-aeb4-aa508e543658.png">
 
-- 위에 사전 테스트한 결과를 참고하여 진행하되, 현재 OAO Project에서는 Client 파일에 알고리즘 TDD 소스가 들어가기 때문에 디렉토리를 바꾸어서 작업함
+- 위에 사전 테스트한 결과를 참고하여 진행하되, 현재 OAO Project에서는 Client 파일에 알고리즘 TDD 소스가 들어가기 때문에 디렉토리를 바꾸어서 작업함.
+  - client 디렉토리에 yarn이 설치되어 있기 때문에 `cd client`를 해줘야 한다.
+
 - 또한, github actions yml 파일에 `paths: client/**`를 추가해서 클라이언트단 소스가 변경될 때만 돌아가도록 만들었다. (클라이언트 파일만 Test 대상이기 때문)
 
 
