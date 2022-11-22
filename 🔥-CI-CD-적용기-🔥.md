@@ -24,6 +24,9 @@ codecov는 PR Review를 진행할 때마다 _해당 PR이 code coverage를 100% 
 # CD
 [yarn+express docker 적용 테스트](https://kumsil1006.tistory.com/44)
 
+## 도커 + 자동배포 적용 배경
+변경점이 생길 때마다 서버를 재구성하는 것은 너무 힘든 일이었다.. 추가로, 로컬에서는 잘 되는데, 서버로 올리면 잘 안 되는 경우가 생겨서 이에 대한 해소 방안도 필요했다. 이와 더불어, 개발 서버와 release 서버를 분리하게 되면서 모든 서버에 설정을 넣는 것은 비효율적이라 생각했다.
+
 ## FrontEnd 도커 설정
 
 - `/dist`에 번들링된 index.html을 뿌려줌
