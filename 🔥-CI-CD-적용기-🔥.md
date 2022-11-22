@@ -67,9 +67,23 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 - 따라서, client, server yml에 각각 변경점이 생겼을 때 빌드 후 pull하도록 설정하여 pull받은 컨테이너만 update하도록 설정했다.
 - 이로 인해, client단 소스가 변경되었을 때는 client container만, server 소스가 변경되었을 때는 server container만 pull 하여 docker compose 부하를 줄이고자 했다. 추가로, github workflow yml file을 분리했기 때문에 실행하는 빌드&배포 부하와 배포로 인한 서버 중단과 이로 인해 일어나는 문제(세션, memory db 휘발)를 최소화하고자 했다.
 
+## client node_modules caching
+- node_modules에 변경이 없는데도 불구하고 매번 yarn install을 하면 비효율적이다. 그렇기때문에 marketplace에 있는 cache action을 이용해 caching해주기로 했다
+- nnode_modules에 대한 cache 검사를 한 후 모듈에 변한 것이 있다면 yarn install을 실행해주고, 변화가 없다면 그 다음 step으로 넘어간다.
+
 ## 결과물
 ### backend
 ![스크린샷 2022-11-22 오후 9 54 09](https://user-images.githubusercontent.com/39304306/203319076-792414a3-5b62-45c8-93e4-3a142fc4454c.png)
 
 ### frontend
 ![스크린샷 2022-11-22 오후 9 55 09](https://user-images.githubusercontent.com/39304306/203319214-ecd5306e-54ad-4f99-b7ea-b1c7a4dd3190.png)
+
+# Github Action 수행시 slack에 알림주기
+- 우리 프로젝트에선... main과 release에
+  - client source에 변화가 있는 PR이 올라가면 code coverage Action이 수행된다.
+  - client/server source 변화가 있는 push가 일어나면 CD Action이 수행된다.
+- 이 Action들에 대해 매번 성공/실패를 보기 위해서는 Actions에 들어가서 확인해야하는 번거로움이 있었다. 그렇기때문에 slack에 이런 Action들이 수행되면 메세지를 보내주는 Action을 만들기로 하였다.
+- [카카오웹툰은 GitHub Actions를 어떻게 사용하고 있을까?
+](https://fe-developers.kakaoent.com/2022/220106-github-actions/) 글의 *Composite Action 만들어보기*를 참고하면 쉽게 Action을 만들 수 있다.
+### 결과물
+<img width="633" alt="image" src="https://user-images.githubusercontent.com/97649363/203386090-fc9d7b11-7bf7-437b-93ab-6374e8369ce3.png">
