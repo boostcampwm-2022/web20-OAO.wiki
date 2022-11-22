@@ -1,5 +1,5 @@
 # CI
-## 1. Codecov + Jest 적용
+## Codecov + Jest 적용
 [typescript + jest codecov 적용 사전 테스트](https://kumsil1006.tistory.com/43)
 
 ### 도입 배경
@@ -21,8 +21,46 @@ codecov는 PR Review를 진행할 때마다 _해당 PR이 code coverage를 100% 
 - 또한, github actions yml 파일에 `paths: client/**`를 추가해서 클라이언트단 소스가 변경될 때만 돌아가도록 만들었다. (클라이언트 파일만 Test 대상이기 때문)
 
 
-## 2. Docker 설정
+# CD
 [yarn+express docker 적용 테스트](https://kumsil1006.tistory.com/44)
 
+## FrontEnd 도커 설정
 
-# CD
+- `/dist`에 번들링된 index.html을 뿌려줌
+
+### 깨달은 점
+
+- docker 실행 시 host post:container server port를 매핑해야된다는 것을 알게 되었다.
+
+```shell
+docker run -d -p [내 local port]:[container에서 켜져있는 port] ghcr.io/kumsil1006/oao:latest
+```
+
+### Docker pull & run
+
+```shell
+docker pull ghcr.io/kumsil1006/oao:oao-client
+docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
+```
+
+## BackEnd 도커 설정
+1. github actions에서 ts build
+
+2. Dockerfile에서 build된 파일 copy 및 run
+
+3. backend에 실행되어 있는 express 서버를 확인할 수 있다.
+
+![image](https://user-images.githubusercontent.com/39304306/203285589-0dc32207-c5c1-4019-a777-c68d8e31df1d.png)
+
+
+## NGINX 도커 설정
+
+- proxy용 서버 사용
+- /: frontend, /api: backend로 프록시
+
+## Docker Compose 설정
+
+- docker compose는 pull 받은 container만 compose를 다시 해준다.
+- 따라서, client, server yml에 각각 변경점이 생겼을 때 빌드 후 pull하도록 설정하여 pull받은 컨테이너만 update하도록 설정했다.
+- 이로 인해, client단 소스가 변경되었을 때는 client container만, server 소스가 변경되었을 때는 server container만 pull 하여 docker compose 부하를 줄이고자 했다. 추가로, github workflow yml file을 분리했기 때문에 실행하는 빌드&배포 부하와 배포로 인한 서버 중단과 이로 인해 일어나는 문제(세션, memory db 휘발)를 최소화하고자 했다.
+
