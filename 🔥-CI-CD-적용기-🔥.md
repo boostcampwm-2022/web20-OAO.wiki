@@ -67,3 +67,9 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 - 따라서, client, server yml에 각각 변경점이 생겼을 때 빌드 후 pull하도록 설정하여 pull받은 컨테이너만 update하도록 설정했다.
 - 이로 인해, client단 소스가 변경되었을 때는 client container만, server 소스가 변경되었을 때는 server container만 pull 하여 docker compose 부하를 줄이고자 했다. 추가로, github workflow yml file을 분리했기 때문에 실행하는 빌드&배포 부하와 배포로 인한 서버 중단과 이로 인해 일어나는 문제(세션, memory db 휘발)를 최소화하고자 했다.
 
+## 결과물
+### backend
+![스크린샷 2022-11-22 오후 9 54 09](https://user-images.githubusercontent.com/39304306/203319076-792414a3-5b62-45c8-93e4-3a142fc4454c.png)
+
+### frontend
+![스크린샷 2022-11-22 오후 9 55 09](https://user-images.githubusercontent.com/39304306/203319214-ecd5306e-54ad-4f99-b7ea-b1c7a4dd3190.png)
