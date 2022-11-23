@@ -89,6 +89,32 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 <img width="633" alt="image" src="https://user-images.githubusercontent.com/97649363/203386090-fc9d7b11-7bf7-437b-93ab-6374e8369ce3.png">
 
 # github release 및 release note 작성 자동화
+- release branch에 PR 날아갈 때마다 release되도록 설정
+- `body`에 `changelog`를 추가해서 변경점을 추적해준다. (꿀기능)
 
 ![스크린샷 2022-11-23 오후 2 52 24](https://user-images.githubusercontent.com/39304306/203480430-5bc5daf9-2f5b-45b4-9256-0412b2cba4e0.png)
 
+```
+name: Release Github Application Version
+on:
+  pull_request:
+    branches:
+      - release
+
+jobs:
+  release-application:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Github Release 최신 tag 받아오기
+        id: tag_version
+        uses: mathieudutour/github-tag-action@v6.1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: GitHub project release 업데이트
+        uses: ncipollo/release-action@v1
+        with:
+          tag: ${{ steps.tag_version.outputs.new_tag }}
+          name: Release ${{ steps.tag_version.outputs.new_tag }}
+          body: ${{ steps.tag_version.outputs.changelog }}
+```
