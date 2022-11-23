@@ -87,3 +87,8 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 ](https://fe-developers.kakaoent.com/2022/220106-github-actions/) 글의 *Composite Action 만들어보기*를 참고하면 쉽게 Action을 만들 수 있다.
 ### 결과물
 <img width="633" alt="image" src="https://user-images.githubusercontent.com/97649363/203386090-fc9d7b11-7bf7-437b-93ab-6374e8369ce3.png">
+
+# github release 및 release note 작성 자동화
+
+![스크린샷 2022-11-23 오후 2 52 24](https://user-images.githubusercontent.com/39304306/203480430-5bc5daf9-2f5b-45b4-9256-0412b2cba4e0.png)
+
