@@ -69,7 +69,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%94%A5-CI-CD-%EC%A0%81%EC%9A%A9%EA%B8%B0-with-release-%EC%9E%90%EB%8F%99%ED%99%94-%F0%9F%94%A5">OAO! CI CD 적용기 with release 자동화</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B0-~~%EC%A0%9C-2%ED%99%94~~">우당탕탕 TDD 적용기 ~~제2화~~</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B02:-%EA%B2%80%EC%A6%9D%EB%8F%84-%EA%B2%80%EC%A6%9D-%EB%82%98%EB%A6%84">우당탕탕 TDD 적용기2: 검증도 검증 나름</a>
   </li>
 </ul>
 
