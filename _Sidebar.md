@@ -138,4 +138,7 @@
   <li>
     <a href="https://docs.google.com/presentation/d/1GA1XsQeLNyqLWKkhT-twUr7KHdBU2k1_rmnTcazc17w/edit?usp=sharing">1주차</a>
   </li>
+  <li>
+    <a href="https://docs.google.com/presentation/d/1MPtlvA6SpUWoDCrer0ab768cuVbykCIHdW9fspxcHcE/edit?usp=sharing">2주차</a>
+  </li>
 </ul>
