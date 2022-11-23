@@ -105,9 +105,22 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 3. oao-proxy
 
 # github release 및 release note 작성 자동화
-
+## 기능 설명
 - release branch에 PR 날아갈 때마다 release되도록 설정
 - `body`에 `changelog`를 추가해서 변경점을 추적해준다. (꿀기능)
+
+## 도입 배경
+- release 버전을 매번 수동으로 관리하기 어렵따!
+- github registry의 이미지 버전을 tag로 관리하는데, 자동으로 버전이 라벨링되고 release 시 version up을 해줬으면 좋겠다!
+- git release 시 변경점을 모두 기록해주고, 기능 추가(feat)인지, 버그 수정(fix)인 지에 대한 release note도 자동으로 생성해주다니..!! 이 기능을 사용하지 않을 이유가 없겠군!
+
+## 고민들
+- server, client의 스크립트에 각각 Release를 넣으면, client, server가 모두 배포되는 상황에 version up이 두 번 일어날 것 같다. 이렇게 버전 관리를 하는 것이 과연 맞을까에 대한 고민들.!
+  - server, client가 모두 한 repository에서 관리되고 있고, 현재 계획상 release를 하면 기능 단위로 배포하기 때문에, server, client가 한 번에 올라갈 것이다. (hotfix 제외)
+
+- 버전 관리 up 시 latest release를 기준으로 version update를 해주는데, 이 기능이 너무 좋아보였다..!!
+  - 추후에 minor update를 할 때 스크립트를 가다듬으면 버전 관리를 더 잘 할 수 있을 것 같다.
+  - 다만, release 이후 hotfix를 한다면 버전 관리를 어떻게 하면 좋을지 고민이다. (minor 배포, major 배포, hotfix 등 좀 더 세세한 작업들은 오히려 수동으로 하는 게 낫지 않을까.. 라는 생각이 들었다. 공식문서를 보면서 좀 더 잘 만들 수 있을 것 같다.)
 
 ![스크린샷 2022-11-23 오후 2 52 24](https://user-images.githubusercontent.com/39304306/203480430-5bc5daf9-2f5b-45b4-9256-0412b2cba4e0.png)
 
