@@ -88,7 +88,22 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 ### 결과물
 <img width="633" alt="image" src="https://user-images.githubusercontent.com/97649363/203386090-fc9d7b11-7bf7-437b-93ab-6374e8369ce3.png">
 
+
+# release branch 분리하기
+
+## github registry
+### dev
+1. oao-dev-client
+2. oao-dev-server
+3. oao-dev-proxy
+
+### release
+1. oao-client
+2. oao-server
+3. oao-proxy
+
 # github release 및 release note 작성 자동화
+
 - release branch에 PR 날아갈 때마다 release되도록 설정
 - `body`에 `changelog`를 추가해서 변경점을 추적해준다. (꿀기능)
 
