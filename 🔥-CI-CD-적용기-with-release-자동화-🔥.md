@@ -124,6 +124,9 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
   - 추후에 minor update를 할 때 스크립트를 가다듬으면 버전 관리를 더 잘 할 수 있을 것 같다.
   - 다만, release 이후 hotfix를 한다면 버전 관리를 어떻게 하면 좋을지 고민이다. (minor 배포, major 배포, hotfix 등 좀 더 세세한 작업들은 오히려 수동으로 하는 게 낫지 않을까.. 라는 생각이 들었다. 공식문서를 보면서 좀 더 잘 만들 수 있을 것 같다.)
 
+- [추가 고민거리 및 피드백](https://github.com/boostcampwm-2022/web20-OAO/pull/46#discussion_r1030351579)
+  - 1차 release 이후 조사 예정
+
 ![스크린샷 2022-11-23 오후 2 52 24](https://user-images.githubusercontent.com/39304306/203480430-5bc5daf9-2f5b-45b4-9256-0412b2cba4e0.png)
 
 ```yml
