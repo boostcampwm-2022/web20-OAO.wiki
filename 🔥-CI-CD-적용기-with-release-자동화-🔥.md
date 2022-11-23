@@ -111,7 +111,7 @@ docker run -d -p 8080:3000 ghcr.io/kumsil1006/oao:oao-client
 
 ![스크린샷 2022-11-23 오후 2 52 24](https://user-images.githubusercontent.com/39304306/203480430-5bc5daf9-2f5b-45b4-9256-0412b2cba4e0.png)
 
-```
+```yml
 name: Release Github Application Version
 on:
   pull_request:
