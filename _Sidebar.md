@@ -74,6 +74,10 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B03%3A-%EA%B0%92-%EC%9D%BC%EC%B9%98%ED%98%95-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9D%98-%EB%B3%B5%EC%88%98/_edit">우당탕탕 TDD 적용기3: 값 일치형 테스트의 복수</a>
   </li>
+  <li>
+    <a href="">useNavigate를 추가한 순간 리렌더 범위가 확장된 건에 대하여</a>
+  </li>
+
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
