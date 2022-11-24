@@ -69,7 +69,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%94%A5-CI-CD-%EC%A0%81%EC%9A%A9%EA%B8%B0-with-release-%EC%9E%90%EB%8F%99%ED%99%94-%F0%9F%94%A5">OAO! CI CD 적용기 with release 자동화</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B02:-%EA%B2%80%EC%A6%9D%EB%8F%84-%EA%B2%80%EC%A6%9D-%EB%82%98%EB%A6%84">우당탕탕 TDD 적용기2: 검증도 검증 나름</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%A5%A9-%EA%B0%80%EB%A3%A8%EB%A1%9C-%EB%90%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%8B%B8%EC%84%9C-%EB%93%9C%EC%85%94%EB%B3%B4%EC%85%A8%EC%8A%B5%EB%8B%88%EA%B9%8C">우당탕탕 TDD 적용기2: 검증도 검증 나름</a>
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B03%3A-%EA%B0%92-%EC%9D%BC%EC%B9%98%ED%98%95-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9D%98-%EB%B3%B5%EC%88%98/_edit">우당탕탕 TDD 적용기3: 값 일치형 테스트의 복수</a>
