@@ -64,5 +64,6 @@ const Header = (): ReactElement => {
   - Header 컴포넌트 내부가 리렌더되지 않았는데, 갑자기 `Header` 컴포넌트가 리렌더 되기 시작했다.
 
 ### 이유를 아시는 분 제보 부탁드립니다..
+  ㄴ 범인 찾았습니다. [useNavigate custom하기](https://shallowdepth.online/posts/2022/04/why-usenavigate-hook-in-react-router-v6-triggers-waste-re-renders-and-how-to-solve-it/?utm_source=devto&utm_medium=canonical)
 
 
