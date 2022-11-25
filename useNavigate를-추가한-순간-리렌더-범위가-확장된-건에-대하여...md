@@ -67,3 +67,38 @@ const Header = (): ReactElement => {
   ㄴ 범인 찾았습니다. [useNavigate custom하기](https://shallowdepth.online/posts/2022/04/why-usenavigate-hook-in-react-router-v6-triggers-waste-re-renders-and-how-to-solve-it/?utm_source=devto&utm_medium=canonical)
 
 
+### Link Tag 사용 시 리렌더 범위 축소되는 것 확인
+_- 감사합니다 준태님_
+
+```tsx
+const Header = (): ReactElement => {
+  const [login, setUserLogin] = useAtom(loginStateAtom);
+
+  return (
+    <Wrapper>
+      <FlexGrow3>
+        <Link to="/">
+          <Button context={<img src={LongLogo} />} />
+        </Link>
+      </FlexGrow3>
+      {!login && (
+        <Button
+          context={<Text text={'Sign in'} fontFamily="roboto" />}
+          onClick={() => setUserLogin(!login)}
+          margin={'0 3vw 0 0'}
+        />
+      )}
+      {!login && <Button context={<Text text={'Sign up'} fontFamily="roboto" />} />}
+      {login && (
+        <Button context={<Text text={'Sign out'} fontFamily="roboto" />} onClick={() => setUserLogin(!login)} />
+      )}
+    </Wrapper>
+  );
+};
+
+```
+
+- Link tag도 FE 상태가 날아가지 않음.
+- 다만, 페이지 이동 시 검증 등 추가 로직이 들어가거나, 어떤 함수의 결과로 페이지 이동이 발생해야 하면 useNavigate, 아닌 경우에는 Link tag를 사용
+
+<img width="1061" alt="스크린샷 2022-11-25 오후 4 00 19" src="https://user-images.githubusercontent.com/39304306/203920734-62b6fc96-3de7-456b-a97d-7502cec0d779.png">
