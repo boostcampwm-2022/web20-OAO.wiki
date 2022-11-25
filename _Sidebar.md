@@ -105,54 +105,74 @@
 <ul>
   <li>Typescript</li>
 </ul>
-<h2>🌴 멘토링</h2>
-<ul>
-  <li><a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">2주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차</a></li>
-</ul>
-<h2>🥕 데일리 스크럼</h2>
-<ul>
-  <li>
-     <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차</a>
-  </li>
-</ul>
-<h2>🍒 데일리 개인 회고</h2>
-<ul>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">1주차</a>
-  </li>
-<li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">2주차</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">3주차</a>
-  </li>
-</ul>
-<h2>🐥 주간 회고</h2>
-<ul>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">1주차</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">2주차</a>
-  </li>
-</ul>
-<h2>👯 발표 자료</h2>
-<ul>
-  <li>
-    <a href="https://docs.google.com/presentation/d/1GA1XsQeLNyqLWKkhT-twUr7KHdBU2k1_rmnTcazc17w/edit?usp=sharing">1주차</a>
-  </li>
-  <li>
-    <a href="https://docs.google.com/presentation/d/1MPtlvA6SpUWoDCrer0ab768cuVbykCIHdW9fspxcHcE/edit?usp=sharing">2주차</a>
-  </li>
-  <li>
-    <a href="https://docs.google.com/presentation/d/1_5fHkaxXns9uuwYJdpfhzsjFpYf7MOhKdHl4vgm5MPw/edit#slide=id.g174ffb64dfe_0_0">3주차</a>
-  </li>
-</ul>
+<details>
+  <summary>
+    <h2>🌴 멘토링</h2>
+  </summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">2주차</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차</a></li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <h2>🥕 데일리 스크럼</h2>
+  </summary>
+  <ul>
+    <li>
+       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차</a>
+    </li>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차</a>
+    </li>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차</a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <h2>🍒 데일리 개인 회고</h2>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">1주차</a>
+    </li>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">2주차</a>
+    </li>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">3주차</a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <h2>🐥 주간 회고</h2>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">1주차</a>
+    </li>
+    <li>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">2주차</a>
+    </li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <h2>👯 발표 자료</h2>
+  </summary>
+  <ul>
+    <li>
+      <a href="https://docs.google.com/presentation/d/1GA1XsQeLNyqLWKkhT-twUr7KHdBU2k1_rmnTcazc17w/edit?usp=sharing">1주차</a>
+    </li>
+    <li>
+      <a href="https://docs.google.com/presentation/d/1MPtlvA6SpUWoDCrer0ab768cuVbykCIHdW9fspxcHcE/edit?usp=sharing">2주차</a>
+    </li>
+    <li>
+      <a href="https://docs.google.com/presentation/d/1_5fHkaxXns9uuwYJdpfhzsjFpYf7MOhKdHl4vgm5MPw/edit#slide=id.g174ffb64dfe_0_0">3주차</a>
+    </li>
+  </ul>
+</details>
