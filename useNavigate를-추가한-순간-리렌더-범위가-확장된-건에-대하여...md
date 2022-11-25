@@ -61,7 +61,7 @@ const Header = (): ReactElement => {
 #### 차이가 보이시나요..?
 
 - `const navigate = useNavigate();` 코드를 추가한 순간부터 리렌더 범위가 확장되었습니다.
-  - Header 컴포넌트 내부가 리렌더되지 않았는데, 갑자기 `Header` 컴포넌트가 리렌더 되기 시작했다.
+  - Header 컴포넌트 내부가 리렌더되지 않았는데, 갑자기 `Header` 컴포넌트가 리렌더 되기 시작했어요..
 
 ### 이유를 아시는 분 제보 부탁드립니다..
   ㄴ 범인 찾았습니다. [useNavigate custom하기](https://shallowdepth.online/posts/2022/04/why-usenavigate-hook-in-react-router-v6-triggers-waste-re-renders-and-how-to-solve-it/?utm_source=devto&utm_medium=canonical)
