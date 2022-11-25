@@ -151,4 +151,7 @@
   <li>
     <a href="https://docs.google.com/presentation/d/1MPtlvA6SpUWoDCrer0ab768cuVbykCIHdW9fspxcHcE/edit?usp=sharing">2주차</a>
   </li>
+  <li>
+    <a href="https://docs.google.com/presentation/d/1_5fHkaxXns9uuwYJdpfhzsjFpYf7MOhKdHl4vgm5MPw/edit#slide=id.g174ffb64dfe_0_0">3주차</a>
+  </li>
 </ul>
