@@ -12,6 +12,8 @@
 
 #### 🧐 아주 미약하게 렌더링 범위가 축소된 것을 볼 수 있다.
 
+[React.memo 적용 소스코드](https://github.com/boostcampwm-2022/web20-OAO/commit/6b931872925997bf9295c923b9143f29f49d72ef)
+
 _하지만 최적화무새에게는 아직 부족하지.._
 
 
@@ -36,6 +38,8 @@ const startPauseButton = useMemo(() => {
     );
   }, []);
 ```
+
+[useMemo Hook으로 개선된 소스코드](https://github.com/boostcampwm-2022/web20-OAO/commit/3391c73629179f6d02fe016f217ddbc828258590)
 
 #### 하지만 더덕더덕 붙어있는 useMemo 코드들과 Time interaction container가 통째로 재렌더링되는 것은 컴포넌트 분리로 문제를 해결해야 할 것 같았다..
 
