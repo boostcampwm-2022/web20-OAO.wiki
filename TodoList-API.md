@@ -19,8 +19,8 @@
 
 ### `TodoList.getSortedList(type, compare)`
 
-### `TodoList.add`
+### `TodoList.add()`
 
-### `TodoList.edit`
+### `TodoList.edit()`
 
-### `TodoList.remove`
+### `TodoList.remove()`
