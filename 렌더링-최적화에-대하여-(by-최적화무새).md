@@ -50,7 +50,7 @@ const startPauseButton = useMemo(() => {
 ![image](https://user-images.githubusercontent.com/39304306/204094465-201ae3a1-f2fb-4c00-9acb-faabaad55466.png)
 
 
-### 컴포넌트 분리하기
+## 3. 컴포넌트 분리하기
 - 이제야 속이 좀 후련해졌다.
 - 컨테이너 전체 -> 각각의 컴포넌트들로 렌더링 범위가 축소되었다.
 
