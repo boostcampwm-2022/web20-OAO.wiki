@@ -4,6 +4,10 @@
 - 자녀 컴포넌트가 변하지 않았는데 불필요한 렌더링을 계속 하는 문제를 `React.memo`로 해결할 수 있다.
 - 최적화된 컴포넌트를 리턴하여 렌더링이 될 상황에 Prop check 수행, **Props 변화가 있을 때만 렌더링**하도록 설정함.
 
+```tsx
+export default memo(Image);
+```
+
 ### before
 <img width="500" src="https://user-images.githubusercontent.com/39304306/204091683-44d46b0d-ae39-4104-b9de-737e1346a309.png" />
 
@@ -51,5 +55,6 @@ const startPauseButton = useMemo(() => {
 - 컨테이너 전체 -> 각각의 컴포넌트들로 렌더링 범위가 축소되었다.
 
 <img width="880" alt="스크린샷 2022-11-26 오후 11 31 52" src="https://user-images.githubusercontent.com/39304306/204094062-2f013aba-106d-420e-b1ed-b0010f48d623.png">
+
 
 [여기까지의 소스코드](https://github.com/boostcampwm-2022/web20-OAO/tree/a905c4e356450fc2c335bd7a7f9b07fae7a94d80)
