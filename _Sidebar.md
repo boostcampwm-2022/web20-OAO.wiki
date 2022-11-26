@@ -80,7 +80,9 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/useNavigate%EB%A5%BC-%EC%B6%94%EA%B0%80%ED%95%9C-%EC%88%9C%EA%B0%84-%EB%A6%AC%EB%A0%8C%EB%8D%94-%EB%B2%94%EC%9C%84%EA%B0%80-%ED%99%95%EC%9E%A5%EB%90%9C-%EA%B1%B4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC..">useNavigate를 추가한 순간 리렌더 범위가 확장된 건에 대하여</a>
   </li>
-
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-(by-%EC%B5%9C%EC%A0%81%ED%99%94%EB%AC%B4%EC%83%88)">렌더링 범위 최적화에 대하여 (by 최적화무새)</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
