@@ -15,4 +15,24 @@
 _하지만 최적화무새에게는 아직 부족하지.._
 
 
-prop이 원시 타입이 아니면 함수형 컴포넌트(부모)가 렌더링될 때마다 prop이 새로운 object이기 때문에 `memo(Child);` 해도 제대로 작동 안 할 수 있다.
+#### 문제 인식
+- prop는 **원시 타입이 아니면** 함수형 컴포넌트(부모)가 렌더링될 때마다 **prop이 새로운 object**이기 때문에 `memo(Child);` 해도 제대로 작동 안 할 수 있다.
+- 이러한 경우에는 useMemo Hook과 함께 써야 최적화가 가능하다.
+
+## 2. useMemo Hook과 함께 쓰기
+<img width="500" alt="스크린샷 2022-11-26 오후 10 49 29" src="https://user-images.githubusercontent.com/39304306/204092183-48e864c1-ad21-45f0-8816-f614e78242c1.png">
+
+```tsx
+const startPauseButton = useMemo(() => {
+    return <Button context={<Image src={buttonConfig.src} />} onClick={handleOnToggle} />;
+  }, [buttonConfig.src]);
+
+  const postponeDoneButton = useMemo(() => {
+    return (
+      <>
+        <Button context={<Image src={Postpone} />} />
+        <Button context={<Image src={Done} />} />
+      </>
+    );
+  }, []);
+```
