@@ -9,3 +9,5 @@
 ### `TodoList.postponeDeadline`
 
 ### `TodoList.lowerImportance`
+
+### `TodoList.setDone`
