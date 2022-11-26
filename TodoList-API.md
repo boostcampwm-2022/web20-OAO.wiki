@@ -1,5 +1,7 @@
 ## `Class: TodoList`
 
+### `new TodoList()`
+
 ### `TodoList.getActiveTodo`
 
 ### `TodoList.postponeForToday`
@@ -11,3 +13,14 @@
 ### `TodoList.lowerImportance`
 
 ### `TodoList.setDone`
+
+---
+미구현
+
+### `TodoList.getSortedList()`
+
+### `TodoList.add`
+
+### `TodoList.edit`
+
+### `TodoList.remove`
