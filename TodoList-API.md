@@ -2,17 +2,17 @@
 
 ### `new TodoList()`
 
-### `TodoList.getActiveTodo`
+### `TodoList.getActiveTodo()`
 
-### `TodoList.postponeForToday`
+### `TodoList.postponeForToday()`
 
-### `TodoList.postponeTemporally`
+### `TodoList.postponeTemporally()`
 
-### `TodoList.postponeDeadline`
+### `TodoList.postponeDeadline()`
 
-### `TodoList.lowerImportance`
+### `TodoList.lowerImportance()`
 
-### `TodoList.setDone`
+### `TodoList.setDone()`
 
 ---
 미구현
