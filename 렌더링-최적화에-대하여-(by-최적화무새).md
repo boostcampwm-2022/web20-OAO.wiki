@@ -36,3 +36,16 @@ const startPauseButton = useMemo(() => {
     );
   }, []);
 ```
+
+#### 하지만 더덕더덕 붙어있는 useMemo 코드들과 Time interaction container가 통째로 재렌더링되는 것은 컴포넌트 분리로 문제를 해결해야 할 것 같았다..
+
+![image](https://user-images.githubusercontent.com/39304306/204094465-201ae3a1-f2fb-4c00-9acb-faabaad55466.png)
+
+
+### 컴포넌트 분리하기
+- 이제야 속이 좀 후련해졌다.
+- 컨테이너 전체 -> 각각의 컴포넌트들로 렌더링 범위가 축소되었다.
+
+<img width="880" alt="스크린샷 2022-11-26 오후 11 31 52" src="https://user-images.githubusercontent.com/39304306/204094062-2f013aba-106d-420e-b1ed-b0010f48d623.png">
+
+[여기까지의 소스코드](https://github.com/boostcampwm-2022/web20-OAO/tree/a905c4e356450fc2c335bd7a7f9b07fae7a94d80)
