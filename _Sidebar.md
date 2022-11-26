@@ -37,7 +37,7 @@
       <a href="">API</a>
     </li>
     <li>
-      <a href="">TodoList API</a>
+      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API">TodoList API</a>
     </li>
     <li>
       <a href="">ERD</a>
