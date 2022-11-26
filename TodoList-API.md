@@ -17,7 +17,7 @@
 ---
 미구현
 
-### `TodoList.getSortedList()`
+### `TodoList.getSortedList(type, compare)`
 
 ### `TodoList.add`
 
