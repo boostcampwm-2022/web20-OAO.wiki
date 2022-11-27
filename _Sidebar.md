@@ -83,6 +83,9 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-(by-%EC%B5%9C%EC%A0%81%ED%99%94%EB%AC%B4%EC%83%88)">렌더링 범위 최적화에 대하여 (by 최적화무새)</a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EB%A5%B8-import%EB%AC%B8">매번 다른 import문</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
