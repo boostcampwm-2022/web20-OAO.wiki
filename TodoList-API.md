@@ -6,12 +6,12 @@
   new TodoList(todoArr)
   ```
 - **매개변수** <p>
-  `todoArr` : Todo Object가 들어있는 배열 
+  `todoArr` : Todo 객체들이 들어있는 배열 
 - **반환값** <p>
   TodoList 인스턴스
 
 ## `TodoList.getActiveTodo()`
-현재 실행해야 하는 Todo *= Active Todo* 객체를 반환합니다.
+Active Todo (*= 현재 실행해야 하는 Todo* ) 객체를 반환합니다.
   ```
   todoList.getActiveTodo()
   ```
@@ -21,7 +21,7 @@
   Active Todo 객체
 
 ## `TodoList.postponeForToday()`
-Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
+Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다. 이 메서드를 호출하면 현재의 Active Todo의 상태가 From 값 변화에 따라 자동으로 `WAIT`으로 바뀌고, 다음날까지 다시는 `todoList.getActiveTodo()`로 반환되지 않습니다.
   ```
   todoList.postponeForToday()
   ```
@@ -31,7 +31,7 @@ Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 
   새로운 TodoList 인스턴스
 
 ## `TodoList.postponeTemporally()`
-Active Todo의 lastPostponed 값을 현재로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
+Active Todo의 lastPostponed 값을 현재로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다. 이 메서드에 이어 `todoList.getActiveTodo()`를 호출하면, 기존의 Active Todo와 Deadline, Importance 값이 같은 다른 Todo가 반환됩니다.
   ```
   todoList.postponeTemporally()
   ```
@@ -82,10 +82,54 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
 ---
 미구현
 
-## `TodoList.getSortedList(type, compare)`
+## `TodoList.getSortedList()`
+`getSortedList()` 메서드는 인자로 넘긴 타입의 Todo들을 비교함수 배열 순서에 따라 정렬하여 배열에 담아 반환합니다.
+  ```
+  todoList.getSortedList(type, compareArr)
+  ```
+- **매개변수** <p>
+  `type` : 반환할 Todo 배열의 목적 상태값. `DONE`, `WAIT`, `READY` 중 하나. <p>
+  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수가 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
+- **반환값** <p>
+  정렬된 Todo 객체 배열
 
 ## `TodoList.add()`
+`add()` 메서드는 인자로 전달된 todo 정보를 토대로 새로운 Todo 인스턴스를 생성하여 전체 Todo 배열에 삽입하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
+  ```
+  todoList.add(todo)
+  ```
+- **매개변수** <p>
+  `todo` : 새로 생성할 todo의 정보를 담고 있는 객체. 
+- **반환값** <p>
+  새로운 TodoList 인스턴스
 
 ## `TodoList.edit()`
+`edit()` 메서드는 인자로 전달된 id의 Todo의 값들을 마찬가지로 인자로 전달한 todo 정보를 토대로 변경합니다. 이후 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
+  ```
+  todoList.edit(id, todo)
+  ```
+- **매개변수** <p>
+  `id` : 변경할 Todo의 id 값 <p>
+  `todo` : 변경할 todo 정보를 담고 있는 객체. 
+- **반환값** <p>
+  새로운 TodoList 인스턴스
 
 ## `TodoList.remove()`
+인자로 전달된 id의 Todo를 TodoList에서 삭제합니다. 해당 Todo가 삭제된 새로운 TodoList를 반환합니다.
+  ```
+  todoList.remove(id)
+  ```
+- **매개변수** <p>
+  `id` : 삭제할 Todo의 id 값 <p>
+- **반환값** <p>
+  새로운 TodoList 인스턴스
+
+## `TodoList.summary()`
+TodoList의 각종 메타데이터를 요약하여 객체로 반환합니다.
+  ```
+  todoList.summary()
+  ```
+- **매개변수** <p>
+  *없음*
+- **반환값** <p>
+  메타데이터가 담긴 객체
