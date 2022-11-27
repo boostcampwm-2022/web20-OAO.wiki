@@ -1,4 +1,8 @@
-### Github Issue 사용하기
+### Github Issue?
+
+![image](https://user-images.githubusercontent.com/13706388/204131121-2b313eed-62a4-432c-b28f-d7c0423d51d3.png)
+
+Github Issue는 Github에서 제공하는 편리한 기능이다. 레포지토리마다 Issue를 생성해서 관련된 문제사항이나 앞으로 작성해야 하는 작업 사항들을 적어 보관해 둘 수 있다. 대부분의 경우 버그리포트를 작성하거나, 진행중이거나 계획하고 있는 피처 개발 계획 등을 적어두는 방식으로 활용한다. 
 
 ### Github Issue 똑똑하게 사용하기 <br>: Branch와 Commit 연동
 
