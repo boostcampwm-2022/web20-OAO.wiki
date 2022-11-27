@@ -73,10 +73,10 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
 ## `TodoList.updateElapsedTime()`
 `updateElapsedTime()` 메서드는 Active Todo의 ElapsedTime 값을 인자로 주어진 값으로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
-  todoList.updateElapsedTime()
+  todoList.updateElapsedTime(elapsedTime)
   ```
 - **매개변수** <p>
-  *milliSecond*로 표현된 Active Todo의 현재 소요시간
+  `elapsedTime` : *milliSecond*로 표현된 Active Todo의 현재 소요시간
 - **반환값** <p>
   새로운 TodoList 인스턴스
 ---
