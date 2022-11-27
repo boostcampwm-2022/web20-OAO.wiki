@@ -1,1 +1,0 @@
-[![Video Label](https://img.youtube.com/vi/o8L8B5VfhhI/0.jpg)](https://www.youtube.com/watch?v=o8L8B5VfhhI)
