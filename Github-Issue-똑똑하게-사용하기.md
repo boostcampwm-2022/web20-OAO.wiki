@@ -88,6 +88,18 @@ Steps to reproduce the behavior:
 
 ### Tasklist로 Issue간 상태 참조하기
 
+Issue를 사용하다 보면, Issue간의 관계가 생기거나, Issue간 hierarchy가 있어 이를 통합적으로 관리하고 싶을 때가 있다. 이럴 때는 Github Issue의 Tasklist 기능을 활용하면 좋다. 
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204133111-867166e9-7529-46f6-b681-10178e3e256c.png) → ![image](https://user-images.githubusercontent.com/13706388/204133123-243102aa-6775-41d2-a36a-d4eb26955801.png)</kbd>
+
+우선, Github 내의 대부분의 마크다운 문서에서는 #<Issue Number>를 통해 Issue의 링크를 만들 수 있다. 이렇게만 생성하면 단순하게 링크이지만...
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204133298-35bea8ac-fb5e-4962-a301-8c53a688b426.png)<br>![image](https://user-images.githubusercontent.com/13706388/204133316-12312ee5-0b3a-4194-8d97-79f065e5ccb7.png)</kbd>
+
+위와 같이 Issue Link 앞에 Github 마크다운의 Todo 양식을 적용시키면 Issue에 Tasklist가 적용된다. Tasklist가 적용되면, 연결된 Issue 항목이 닫힐 경우 자동으로 앞의 Todo 체크박스가 체크 상태가 되고, 전체 Tasklist의 진척도가 Issue에 표시되게 된다!
+
+단, 전반적으로 상태 업데이트가 Issue의 변화 이벤트에 의해서 촉발되기 때문에, 별도로 Todo를 체크하거나, 이미 닫힌 Issue를 빈 Todo Syntax에 달아서 신규 생성하는 경우 자동으로 업데이트 되지 않는 등 일부 단점이 존재한다.
+
 ## Github Issue 더더 똑똑하게 사용하기 <br>: Issue Form을 사용해보자
 
 ### 궁극의 편의기능, Issue Form
