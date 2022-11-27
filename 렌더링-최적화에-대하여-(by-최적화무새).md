@@ -51,7 +51,7 @@ const startPauseButton = useMemo(() => {
 
 
 ## 3. 컴포넌트 분리하기
-- 이제야 속이 좀 후련해졌다.
+- 이제야 속이 좀 후련해졌다. 근데 버튼 1초마다 렌더링되는거 좀 불-편하다.. (timer와 상태를 공유하고 있어서 그런듯)
 - 컨테이너 전체 -> 각각의 컴포넌트들로 렌더링 범위가 축소되었다.
 
 <img width="880" alt="스크린샷 2022-11-26 오후 11 31 52" src="https://user-images.githubusercontent.com/39304306/204094062-2f013aba-106d-420e-b1ed-b0010f48d623.png">
