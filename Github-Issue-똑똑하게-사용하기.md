@@ -100,7 +100,7 @@ Issue를 사용하다 보면, Issue간의 관계가 생기거나, Issue간 hiera
 
 단, 전반적으로 상태 업데이트가 Issue의 변화 이벤트에 의해서 촉발되기 때문에, 별도로 Todo를 체크하거나, 이미 닫힌 Issue를 빈 Todo Syntax에 달아서 신규 생성하는 경우 자동으로 업데이트 되지 않는 등 일부 단점이 존재한다.
 
-## Github Issue 더더 똑똑하게 사용하기 <br>: Issue Form을 사용해보자
+## Github Issue 더 더 똑똑하게 사용하기 <br>: Issue Form을 사용해보자
 
 ### 궁극의 편의기능, Issue Form
 > 주의) 이 기능은 2022.11.27 기준 Github에서 제공하는 Beta 기능입니다.
@@ -131,7 +131,7 @@ OaO 프로젝트에 Issue Form을 적용하면서 느낀 대표적인 장점들�
 
 이렇게 다양한 장점들이 있다! Issue Form 사용하자! 두번 사용하자!
 
-## Github Issue 더더더 똑똑하게 사용하기(?)
+## Github Issue 더 더 더 똑똑하게 사용하기(?)
 
 여태까지 다양한 Github Issue 관련 기능들을 둘러보았지만, 전부 Github Web GUI에서 이루어지는 일들일 뿐.... Issue 관련된 여러가지 작업들은 모두 [Github에서 제공하는 API](https://docs.github.com/en/rest)를 통해 자동화가 가능하다.
 
