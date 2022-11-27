@@ -20,7 +20,7 @@
 - **반환값** <p>
   Active Todo 객체
 
-### `TodoList.postponeForToday()`
+## `TodoList.postponeForToday()`
 Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
   todoList.postponeForToday()
@@ -30,7 +30,7 @@ Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 
 - **반환값** <p>
   새로운 TodoList 인스턴스
 
-### `TodoList.postponeTemporally()`
+## `TodoList.postponeTemporally()`
 Active Todo의 lastPostponed 값을 현재로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
   todoList.postponeTemporally()
@@ -40,7 +40,7 @@ Active Todo의 lastPostponed 값을 현재로 변경하고, 해당 변경사항�
 - **반환값** <p>
   새로운 TodoList 인스턴스
 
-### `TodoList.postponeDeadline()`
+## `TodoList.postponeDeadline()`
 Active Todo의 Deadline 값을 하루 증가시키고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
   todoList.postponeDeadline()
@@ -50,7 +50,7 @@ Active Todo의 Deadline 값을 하루 증가시키고, 해당 변경사항이 �
 - **반환값** <p>
   새로운 TodoList 인스턴스
 
-### `TodoList.lowerImportance()`
+## `TodoList.lowerImportance()`
 Active Todo의 Importance 값을 한단계 낮추고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다. 만약 Importance 값이 이미 최저값이라면 아무런 변경도 이루어지지 않습니다.
   ```
   todoList.lowerImportance()
@@ -60,7 +60,7 @@ Active Todo의 Importance 값을 한단계 낮추고, 해당 변경사항이 적
 - **반환값** <p>
   새로운 TodoList 인스턴스
 
-### `TodoList.setDone()`
+## `TodoList.setDone()`
 Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
   todoList.setDone()
@@ -70,7 +70,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
 - **반환값** <p>
   새로운 TodoList 인스턴스
 
-### `TodoList.updateElapsedTime()`
+## `TodoList.updateElapsedTime()`
 `updateElapsedTime()` 메서드는 Active Todo의 ElapsedTime 값을 인자로 주어진 값으로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
   ```
   todoList.updateElapsedTime()
@@ -82,10 +82,10 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
 ---
 미구현
 
-### `TodoList.getSortedList(type, compare)`
+## `TodoList.getSortedList(type, compare)`
 
-### `TodoList.add()`
+## `TodoList.add()`
 
-### `TodoList.edit()`
+## `TodoList.edit()`
 
-### `TodoList.remove()`
+## `TodoList.remove()`
