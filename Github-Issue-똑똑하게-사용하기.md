@@ -43,6 +43,42 @@ resolved
 
 ### Issue Template 기능으로 템플릿 지정하기
 
+Github에서는 Issue Template을 만들어두고, 이를 Issue 생성시에 자동으로 반영하는 기능도 지원한다! 사용 방법은 아래와 같다.
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204132323-1579a83a-56a4-402e-842f-bc0f0f49caec.png)</kbd>
+<br> 1. 레포지토리에 `.github/ISSUE_TEMPLATES/` 디렉토리를 만들고, 내부에 마크다운 파일을 하나 생성한다.
+
+```
+---
+name: (Old) Bug Report
+about: Create a report to help us improve
+title: 'fix: '
+labels: ''
+assignees: ''
+---
+
+## 버그 설명
+
+## **버그 재현법**
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
+
+...
+``` 
+<p>2. 위와 같은 양식으로 마크다운 파일을 작성한다. 상단부 ---로 구분된 영역은 템플릿의 메타데이터를 지정하는 부분이며, 템플릿의 이름, 간단한 설명, 디폴트 제목, 자동으로 달릴 라벨과 담당자를 미리 지정해 둘 수 있다. 그 아래의 영역은 마크다운 양식으로 자동으로 들어가 있을 내용을 작성하면, 해당 템플릿으로 이슈를 생성했을 때, 자동으로 해당 내용들이 들어가 있는 것을 확인할 수 있다.
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204132647-4fe0b3b0-8adc-450a-be8c-e053f3484759.png)</kbd>
+<br> 3. 이제 해당 템플릿을 main branch에 push한 후, 레포지토리 Issue Tab에 가서 Create Branch를 누르면...
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204132745-8222c329-763e-4ceb-a8fa-19091ef28dd2.png)</kbd>
+<br> 4. 위와 같이 생성한 Issue Template이 메타데이터에 지정한 제목과 설명으로 나타나는 것을 확인할 수 있다. 
+
+<kbd>![image](https://user-images.githubusercontent.com/13706388/204132754-94d45e67-82d7-4671-bac9-c268a110e496.png)</kbd>
+<br> 5. Create Issue로 Issue를 생성해보면, 아까 지정한 양식이 그대로 적용되어 있는 것을 확인할 수 있다!
+
 ### Tasklist로 Issue간 상태 참조하기
 
 ## Github Issue 더더 똑똑하게 사용하기 <br>: Issue Form을 사용해보자
