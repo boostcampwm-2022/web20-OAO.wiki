@@ -17,7 +17,7 @@ Github Issue는 Github에서 제공하는 편리한 기능이다. 레포지토�
 <br> 2. Branch를 생성할 Source 브랜치를 고르고, 브랜치명을 확인/수정한다. 
 <br> 3. Create Branch 버튼을 누르면 Branch 생성 완료!
 
-### Commit으로 Issue 닫기
+### Commit과 Issue 연결하기
 
 Github는 Commit을 Branch와 연결짓는 기능도 제공한다. 아주 간단하게 Commit message에 `#<Issue Number>`를 작성하면 remote에 올라 갈 때 자동으로 Issue에 해당 커밋을 참조하고 있다고 표시가 생겨난다. 
 
