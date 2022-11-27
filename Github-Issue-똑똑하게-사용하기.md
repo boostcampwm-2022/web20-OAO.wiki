@@ -19,7 +19,7 @@ Github Issue는 Github에서 제공하는 편리한 기능이다. 레포지토�
 
 ### Commit과 Issue 연결하기
 
-Github는 Commit을 Branch와 연결짓는 기능도 제공한다. 아주 간단하게 Commit message에 `#<Issue Number>`를 작성하면 remote에 올라 갈 때 자동으로 Issue에 해당 커밋을 참조하고 있다고 표시가 생겨난다. 
+Github는 Commit을 Branch와 연결짓는 기능도 제공한다. 아주 간단하게 Commit message에 `#<Issue Number>` 구문이 포함되면 remote에 올라 갈 때 자동으로 Issue에 해당 커밋을 참조하고 있다고 표시가 생겨난다. 
 
 ![image](https://user-images.githubusercontent.com/13706388/204131926-68a4b9b1-1b19-414a-8022-17a3ab48c8b0.png)
 
