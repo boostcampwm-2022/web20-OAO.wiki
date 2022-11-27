@@ -57,7 +57,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/OaO-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95-A-to-Z">OaO 환경설정 A to Z</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Windows%EC%99%80-MacOS-%ED%99%94%ED%95%B4%EC%8B%9C%ED%82%A4%EA%B8%B0">Windows와 MacOS 화해시키기</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/CRLF-%EB%84%88%EA%B0%80-%EB%AD%94%EB%8D%B0-%EB%82%A0-%ED%9E%98%EB%93%A4%EA%B2%8C-%ED%95%B4%3F">CRLF 너가 뭔데 날 힘들게 해?</a>
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Issue-Form-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0">Github Issue Form 도입하기</a>
