@@ -21,6 +21,24 @@ Github Issue는 Github에서 제공하는 편리한 기능이다. 레포지토�
 
 Github는 Commit을 Branch와 연결짓는 기능도 제공한다. 아주 간단하게 Commit message에 `#<Issue Number>`를 작성하면 remote에 올라 갈 때 자동으로 Issue에 해당 커밋을 참조하고 있다고 표시가 생겨난다. 
 
+![image](https://user-images.githubusercontent.com/13706388/204131926-68a4b9b1-1b19-414a-8022-17a3ab48c8b0.png)
+
+이에 더해서 만약 Commit에 아래와 같은 키워드가 있는 경우 Issue를 자동으로 닫아줄 수도 있다!
+```
+close
+closes
+closed
+fix
+fixes
+fixed
+resolve
+resolves
+resolved
+```
+
+다만, Issue 닫기 기능은 해당 커밋이 main branch에 merge되었을 때만 동작한다. 
+또, 동시에 여러개의 Issue를 커밋 메시지에 언급하는 경우, 맨 앞의 하나만 연결되는 단점이 있다.
+
 ## Github Issue 더 똑똑하게 사용하기 <br>: Issue Template과 Tasklist
 
 ### Issue Template 기능으로 템플릿 지정하기
