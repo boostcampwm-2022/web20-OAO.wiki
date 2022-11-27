@@ -60,7 +60,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/CRLF-%EB%84%88%EA%B0%80-%EB%AD%94%EB%8D%B0-%EB%82%A0-%ED%9E%98%EB%93%A4%EA%B2%8C-%ED%95%B4%3F">CRLF 너가 뭔데 날 힘들게 해?</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Issue-Form-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0">Github Issue Form 도입하기</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Issue-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Github Issue 똑똑하게 사용하기</a>
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Project-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0%3F">Github Project 똑똑하게 관리하기</a>
