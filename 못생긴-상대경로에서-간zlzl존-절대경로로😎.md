@@ -9,8 +9,6 @@
 &nbsp;
 # 경로가 예뻐지는 법
 ## vite configuration에서 alias를 만들어주기
-[vite 공식 문서-resolve-alias](https://vitejs-kr.github.io/config/shared-options.html#resolve-alias)
-[Import Aliases in Vite](https://vueschool.io/articles/vuejs-tutorials/import-aliases-in-vite/)
 ```javascript
 # vite.config.ts
 import { defineConfig } from 'vite';
@@ -66,3 +64,8 @@ typescript는 컴파일단계에서 에러를 검출하는데, alias에 대한 �
 <img width="399" alt="스크린샷 2022-11-28 오전 1 18 26" src="https://user-images.githubusercontent.com/97649363/204145864-7e482384-0b10-4e41-a24e-3adc02f983a1.png">
 
 이제야 좀 이쁘고 멋져보이네😎 간단한 설정으로 당신의 경로를 이쁘게 만들어보세요!
+
+# 참고자료
+[vite 공식 문서-resolve-alias](https://vitejs-kr.github.io/config/shared-options.html#resolve-alias)
+
+[Import Aliases in Vite](https://vueschool.io/articles/vuejs-tutorials/import-aliases-in-vite/)
