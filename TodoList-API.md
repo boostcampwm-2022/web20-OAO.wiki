@@ -1,6 +1,6 @@
-## `Class: TodoList`
+# `Class: TodoList`
 
-### `new TodoList()`
+## `new TodoList()`
 새로운 TodoList 클래스 인스턴스를 반환합니다.
   ```
   new TodoList(todoArr)
@@ -10,7 +10,7 @@
 - **반환값** <p>
   TodoList 인스턴스
 
-### `TodoList.getActiveTodo()`
+## `TodoList.getActiveTodo()`
 현재 실행해야 하는 Todo *= Active Todo* 객체를 반환합니다.
   ```
   todoList.getActiveTodo()
