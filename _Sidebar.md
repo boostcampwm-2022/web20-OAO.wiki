@@ -87,7 +87,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A7%A4%EB%B2%88-%EB%8B%A4%EB%A5%B8-import%EB%AC%B8">매번 다른 import문</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/..%5C..%5C--%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EA%B7%B8%EB%A0%87%EA%B2%8C-%EB%AA%BB%EC%83%9D%EA%B8%B8%EB%9E%98%3F-%EC%83%81%EB%8C%80%EA%B2%BD%EB%A1%9C%EC%97%90%EC%84%9C-%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C%EB%A1%9C!">../../ 언제까지 그렇게 못생길래? 상대경로에서 절대경로로!</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/..%5C..%5C--%EC%96%B8%EC%A0%9C%EA%B9%8C%EC%A7%80-%EB%AA%BB%EC%83%9D%EA%B8%B8%EB%9E%98%3F-%EC%83%81%EB%8C%80%EA%B2%BD%EB%A1%9C%EC%97%90%EC%84%9C-%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C%EB%A1%9C!">../../ 언제까지 그렇게 못생길래? 상대경로에서 절대경로로!</a>
   </li>
 </ul>
 
