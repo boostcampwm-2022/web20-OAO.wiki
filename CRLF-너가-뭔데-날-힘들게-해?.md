@@ -1,6 +1,7 @@
 ### Carriage Return 그게 뭔데?
 
 [![Video Label](https://img.youtube.com/vi/o8L8B5VfhhI/0.jpg)](https://www.youtube.com/watch?v=o8L8B5VfhhI)
+(↑ 클릭해서 기계식 타자기 ASMR을 들으며 읽어보자)
 
 CRLF가 대체 뭔지 알기 위해서는 일단 키보드의 전신이라고 할 수 있는 기계식 타자기에 대해 이야기해야 한다. 
 
