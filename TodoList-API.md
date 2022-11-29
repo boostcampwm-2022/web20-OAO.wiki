@@ -24,7 +24,7 @@ Active Todo (*= 현재 실행해야 하는 Todo* ) 객체를 반환합니다.
 - **매개변수** <p>
   *없음*
 - **반환값** <p>
-  Active Todo 객체
+  Active Todo의 PlainTodo 객체
 
 ## `TodoList.postponeForToday()`
 Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다. 이 메서드를 호출하면 현재의 Active Todo의 상태가 From 값 변화에 따라 자동으로 `WAIT`으로 바뀌고, 다음날까지 다시는 `todoList.getActiveTodo()`로 반환되지 않습니다.
@@ -95,7 +95,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   `type` : 반환할 Todo 배열의 목적 상태값. `DONE`, `WAIT`, `READY` 중 하나. <p>
   `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수의 ***이름(string)들***이 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
 - **반환값** <p>
-  정렬된 Todo 객체 배열
+  정렬된 Todo들의 PlainTodo 배열
 
 ## `TodoList.add()`
 `add()` 메서드는 인자로 전달된 todo 정보를 토대로 새로운 Todo 인스턴스를 생성하여 전체 Todo 배열에 삽입하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다.
