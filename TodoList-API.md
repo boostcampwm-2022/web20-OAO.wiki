@@ -1,3 +1,9 @@
+# Type: PlainTodo
+Todo의 정보만을 담고 있는 Plain 객체
+
+# Type: InputTodo
+Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 Type
+
 # `Class: TodoList`
 
 ## `new TodoList()`
