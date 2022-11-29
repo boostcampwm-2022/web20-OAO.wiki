@@ -2,9 +2,17 @@
 TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시스템 (ITodoListDataBase의 구현체)<p>
 클라이언트의 메모리를 사용하므로, 스크립트 종료 시 저장된 데이터는 휘발된다. 
 
-# `Class: IndexedDB`
+## `new MemoryDB()`
+
+# `Class: IndexedDBFactory, IndexedDB`
 TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListDataBase의 구현체)<p>
 클라이언트의 디스크를 사용하므로, 스크립트를 종료해도 사용자의 로컬 환경에 데이터를 저장하고, 이후 사용시 자동으로 저장된 데이터를 불러온다.
+
+## `new IndexedDBFactory()`
+
+## `IndexedDBFactory.createDB()`
+
+## `new IndexedDB()`
 
 # `Type: PlainTodo`
 Todo의 정보만을 담고 있는 Plain 객체
