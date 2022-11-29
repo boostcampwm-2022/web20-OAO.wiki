@@ -1,3 +1,7 @@
+# `Class: MemoryDB`
+
+# `Class: IndexedDB`
+
 # `Type: PlainTodo`
 Todo의 정보만을 담고 있는 Plain 객체
 
