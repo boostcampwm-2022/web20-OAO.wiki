@@ -1,3 +1,9 @@
+# `Type: PlainTodo`
+Todo의 정보만을 담고 있는 Plain 객체
+
+# `Type: InputTodo`
+Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 Type
+
 # `Class: MemoryDB`
 TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시스템 (ITodoListDataBase의 구현체)<p>
 클라이언트의 메모리를 사용하므로, 스크립트 종료 시 저장된 데이터는 휘발된다. 
@@ -22,11 +28,6 @@ TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListD
 
 ## `new IndexedDB()`
 
-# `Type: PlainTodo`
-Todo의 정보만을 담고 있는 Plain 객체
-
-# `Type: InputTodo`
-Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 Type
 
 # `Class: TodoList`
 
