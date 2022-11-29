@@ -9,10 +9,11 @@ Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입�
 ## `new TodoList()`
 새로운 TodoList 클래스 인스턴스를 반환합니다.
   ```
-  new TodoList(todoArr)
+  new TodoList(todoArr, db)
   ```
 - **매개변수** <p>
-  `todoArr` : Todo 객체들이 들어있는 배열 
+  `todoArr` : Todo 객체들이 들어있는 배열 <p>
+  `db` : Todo들의 정보를 저장하는 DB (ITodoListDataBase의 구현체)
 - **반환값** <p>
   TodoList 인스턴스
 
