@@ -79,8 +79,6 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   `elapsedTime` : *milliSecond*로 표현된 Active Todo의 현재 소요시간
 - **반환값** <p>
   새로운 TodoList 인스턴스
----
-미구현
 
 ## `TodoList.getSortedList()`
 `getSortedList()` 메서드는 인자로 넘긴 타입의 Todo들을 비교함수 배열 순서에 따라 정렬하여 배열에 담아 반환합니다.
@@ -89,7 +87,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   ```
 - **매개변수** <p>
   `type` : 반환할 Todo 배열의 목적 상태값. `DONE`, `WAIT`, `READY` 중 하나. <p>
-  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수가 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
+  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수의 ***이름(string)들***이 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
 - **반환값** <p>
   정렬된 Todo 객체 배열
 
