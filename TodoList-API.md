@@ -47,16 +47,31 @@ IndexedDB 인스턴스를 생성해 리턴하는 ***비동기 메서드***. <p>
 # `Class: TodoList`
 
 ## `new TodoList()`
-새로운 TodoList 클래스 인스턴스를 반환합니다.
+새로운 TodoList 클래스 인스턴스를 반환합니다. <p>
+인자로 넘기는 todoArr는 메모리에만 초기에 일시적으로 올라가는 데이터로, 동기화를 위해 DB에 삽입한 값과 동일한 값을 넘기거나, 
   ```
-  new TodoList(todoArr, db)
+  new TodoList(db [, todoArr])
   ```
 - **매개변수** <p>
-  `todoArr` : Todo 객체들이 들어있는 배열 <p>
-  `db` : Todo들의 정보를 저장하는 DB (ITodoListDataBase의 구현체)
+  `db` : Todo들의 정보를 저장하는 DB (ITodoListDataBase의 구현체) <p>
+  `todoArr` : *(optional)* Todo 객체들이 들어있는 배열 (**!!!내부 로직을 위한 선택인자로 사용시에 아무 값도 입력하지 않는 것을 권장함!!!**)
 - **반환값** <p>
   TodoList 인스턴스
 
+- **예시** <p>
+  - MemoryDB를 사용하는 경우
+  ```
+    const mdb = new MemoryDB();
+    const todoList = new todoList(mdb);
+    todoList.init().then(value => setTodoList(value));
+  ```
+  - IndexedDB를 사용하는 경우
+  ```
+    const idbFactory = new IndexedDBFactory();
+    const idb = await idbFactory.init();
+    const todoList = new todoList(idb);
+    todoList.init().then(value => setTodoList(value));
+  ```
 ## `TodoList.getActiveTodo()`
 Active Todo (*= 현재 실행해야 하는 Todo* ) 객체를 반환합니다.
   ```
