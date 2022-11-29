@@ -3,6 +3,14 @@ TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시�
 클라이언트의 메모리를 사용하므로, 스크립트 종료 시 저장된 데이터는 휘발된다. 
 
 ## `new MemoryDB()`
+Memory DB를 생성한다. 인자 없이 생성할 수도 있으나, PlainTodo 배열을 인자로 넘기면 해당 인자값을 기본적으로 저장하고 있는 DB를 반환한다.
+  ```
+  new MemoryDB([,todoList])
+  ```
+- **매개변수** <p>
+  `todoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열
+- **반환값** <p>
+  TodoList 인스턴스
 
 # `Class: IndexedDBFactory, IndexedDB`
 TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListDataBase의 구현체)<p>
