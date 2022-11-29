@@ -1,6 +1,8 @@
 # `Class: MemoryDB`
+TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시스템 (ITodoListDataBase의 구현체)
 
 # `Class: IndexedDB`
+TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListDataBase의 구현체)
 
 # `Type: PlainTodo`
 Todo의 정보만을 담고 있는 Plain 객체
