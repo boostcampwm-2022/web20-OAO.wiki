@@ -54,7 +54,7 @@ IndexedDB 인스턴스를 생성해 리턴하는 ***비동기 메서드***. <p>
   ```
 - **매개변수** <p>
   `db` : Todo들의 정보를 저장하는 DB (ITodoListDataBase의 구현체) <p>
-  `todoArr` : *(optional)* Todo 객체들이 들어있는 배열 (**!!!내부 로직을 위한 선택인자로 사용시에 아무 값도 입력하지 않는 것을 권장함!!!**)
+  `todoArr` : *(optional)* Todo 객체들이 들어있는 배열 **(내부 로직을 위한 선택인자로 사용시에 아무 값도 입력하지 않는 것을 권장함. DB 초기화를 위해서는 `todoList.init()`을 호출하여 초기화된 TodoList 인스턴스를 새로 반환받아 사용해야 함.)**
 - **반환값** <p>
   TodoList 인스턴스
 
