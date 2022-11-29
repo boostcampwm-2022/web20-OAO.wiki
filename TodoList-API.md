@@ -26,6 +26,17 @@ Active Todo (*= 현재 실행해야 하는 Todo* ) 객체를 반환합니다.
 - **반환값** <p>
   Active Todo의 PlainTodo 객체
 
+
+## `TodoList.getTodoById(id)`
+해당 id를 가지는 Todo를 반환합니다.
+  ```
+  todoList.getTodoById(id)
+  ```
+- **매개변수** <p>
+  `id` : Todo의 id <p>
+- **반환값** <p>
+  Todo의 PlainTodo 객체 혹은 `undefined`
+
 ## `TodoList.postponeForToday()`
 Active Todo의 from 프로퍼티를 `내일 00시 00분 00초`로 변경하고, 해당 변경사항이 적용된 TodoList를 새로 반환합니다. 이 메서드를 호출하면 현재의 Active Todo의 상태가 From 값 변화에 따라 자동으로 `WAIT`으로 바뀌고, 다음날까지 다시는 `todoList.getActiveTodo()`로 반환되지 않습니다.
   ```
