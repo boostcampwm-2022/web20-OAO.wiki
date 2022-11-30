@@ -1,60 +1,42 @@
-# `Type: PlainTodo`
-Todo의 정보만을 담고 있는 Plain 객체
-
-# `Type: InputTodo`
-Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 Type
-
-# `Class: MemoryDB`
-TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시스템 (ITodoListDataBase의 구현체)<p>
-클라이언트의 메모리를 사용하므로, 스크립트 종료 시 저장된 데이터는 휘발된다. 
-
-## `new MemoryDB()`
-Memory DB를 생성한다. 인자 없이 생성할 수도 있으나, PlainTodo 배열을 인자로 넘기면 해당 인자값을 기본적으로 저장하고 있는 DB를 반환한다.
-  ```
-  new MemoryDB([,todoList])
-  ```
-- **매개변수** <p>
-  `todoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열
-- **반환값** <p>
-  MemoryDB 인스턴스
-
-# `Class: IndexedDBFactory, IndexedDB`
-TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListDataBase의 구현체)<p>
-클라이언트의 디스크를 사용하므로, 스크립트를 종료해도 사용자의 로컬 환경에 데이터를 저장하고, 이후 사용시 자동으로 저장된 데이터를 불러온다.
-
-## `new IndexedDBFactory()`
-IndexedDB 인스턴스를 생성하기 위한 팩토리 클래스를 생성한다. <p>
-IndexDB 생성을 위해서는 비동기적으로 동작하는 `indexedDBFactory.createDB()`를 호출해서 반환값을 사용해야한다.
-  ```
-  new IndexedDBFactory([,todoList])
-  ```
-- **매개변수** <p>
-  *없음*
-- **반환값** <p>
-  IndexedDBFactory 인스턴스
-
-## `IndexedDBFactory.createDB()`
-IndexedDB 인스턴스를 생성해 리턴하는 ***비동기 메서드***. <p>
-인자값이 없는 경우, 우선 기존에 로컬 디스크에 저장된 데이터를 탐색하고, 있다면 해당 데이터에 연결된다. 로컬에 저장된 데이터가 없다면 디스크에 위치를 확보하고, 비어있는 데이터베이스를 생성한다. 인자값을 넣어 호출하는 경우, 기존에 저장된 데이터를 유지한 채 새로 넣은 인자를 데이터베이스에 추가한다.
-  ```
-  indexedDBFactory.createDB([,todoList])
-  ```
-- **매개변수** <p>
-  `todoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열
-- **반환값** <p>
-  IndexedDB 인스턴스
+# `Type`
+- `PlainTodo` : Todo의 정보만을 담고 있는 Plain 객체 타입<p>
+- `InputTodo` : Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 타입
 
 # `Class: TodoList`
 
+## `createTodoList()`
+  ```
+  createTodoList(dbType [, defaultTodoList]);
+  ```
+- **매개변수** <p>
+  `dbType` : Todo들의 정보를 저장할 DB Type을 나타내는 문자열. ("MemoryDB"와 "IndexedDB" 중 택 1) <p>
+  `defaultTodoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열 (`MemoryDB`를 사용하는 경우 초기값을 완전히 대체하며, `IndexedDB`의 경우 로컬에 저장된 데이터에 인자값을 추가 삽입합니다.)
+- **반환값** <p>
+  TodoList 인스턴스
+- **예시** <p>
+  - MemoryDB를 사용하는 경우
+  ```
+    import {createTodoList} from '@todo/todoList';
+    const todoList = await createTodoList("MemoryDB", defaultTodoList);
+  ```
+  - IndexedDB를 사용하는 경우
+  ```
+    import {createTodoList} from '@todo/todoList';
+    const todoList = await createTodoList("IndexedDB", defaultTodoList);
+  ```
+
 ## `new TodoList()`
+
+> 주의) 이 메서드는 클래스 생성자로, DB 생성과 초기화 과정이 자동으로 이루어지지 않습니다. DB생성과 초기화 과정이 완료된 TodoList 인스턴스를 바로 얻으러면 `createTodoList()` 함수를 대신 사용하세요. DB 생성에 대해서는 문서 최하단의 더 알아보기 이후의 DB Class 설명을 참조해주세요.
+
 새로운 TodoList 클래스 인스턴스를 반환합니다. <p>
-인자로 넘기는 todoArr는 메모리에만 초기에 일시적으로 올라가는 데이터로, 동기화를 위해 DB에 삽입한 값과 동일한 값을 넘기거나, 
+인자로 넘기는 todoArr는 메모리에만 초기에 일시적으로 올라가는 데이터로, DB에 접속해 `todoList.init()`혹은 기타 update 메서드로 새로운 TodoList를 반환받을 때까지 임시로 todoArr의 데이터를 사용한다.
   ```
   new TodoList(db [, todoArr])
   ```
 - **매개변수** <p>
   `db` : Todo들의 정보를 저장하는 DB (ITodoListDataBase의 구현체) <p>
-  `todoArr` : *(optional)* Todo 객체들이 들어있는 배열<br> **(내부 로직을 위한 선택인자로 사용시에 아무 값도 입력하지 않는 것을 권장함. DB 초기화를 위해서는 `todoList.init()`을 호출하여 초기화된 TodoList 인스턴스를 새로 반환받아 사용해야 함.)**
+  `todoArr` : *(optional)* Todo 객체들이 들어있는 배열
 - **반환값** <p>
   TodoList 인스턴스
 
@@ -204,3 +186,46 @@ TodoList의 각종 메타데이터를 요약하여 객체로 반환합니다.
   *없음*
 - **반환값** <p>
   메타데이터가 담긴 객체
+
+---
+# 더 알아보기
+
+# `Class: MemoryDB`
+TodoList에 주입해서 사용 가능한 Memory를 이용하는 자체 DB 시스템 (ITodoListDataBase의 구현체)<p>
+클라이언트의 메모리를 사용하므로, 스크립트 종료 시 저장된 데이터는 휘발된다. 
+
+## `new MemoryDB()`
+Memory DB를 생성한다. 인자 없이 생성할 수도 있으나, PlainTodo 배열을 인자로 넘기면 해당 인자값을 기본적으로 저장하고 있는 DB를 반환한다.
+  ```
+  new MemoryDB([,todoList])
+  ```
+- **매개변수** <p>
+  `todoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열
+- **반환값** <p>
+  MemoryDB 인스턴스
+
+# `Class: IndexedDBFactory, IndexedDB`
+TodoList에 주입해서 사용 가능한 IndexedDB API DB 시스템 (ITodoListDataBase의 구현체)<p>
+클라이언트의 디스크를 사용하므로, 스크립트를 종료해도 사용자의 로컬 환경에 데이터를 저장하고, 이후 사용시 자동으로 저장된 데이터를 불러온다.
+
+## `new IndexedDBFactory()`
+IndexedDB 인스턴스를 생성하기 위한 팩토리 클래스를 생성한다. <p>
+IndexDB 생성을 위해서는 비동기적으로 동작하는 `indexedDBFactory.createDB()`를 호출해서 반환값을 사용해야한다.
+  ```
+  new IndexedDBFactory([,todoList])
+  ```
+- **매개변수** <p>
+  *없음*
+- **반환값** <p>
+  IndexedDBFactory 인스턴스
+
+## `IndexedDBFactory.createDB()`
+IndexedDB 인스턴스를 생성해 리턴하는 ***비동기 메서드***. <p>
+인자값이 없는 경우, 우선 기존에 로컬 디스크에 저장된 데이터를 탐색하고, 있다면 해당 데이터에 연결된다. 로컬에 저장된 데이터가 없다면 디스크에 위치를 확보하고, 비어있는 데이터베이스를 생성한다. 인자값을 넣어 호출하는 경우, 기존에 저장된 데이터를 유지한 채 새로 넣은 인자를 데이터베이스에 추가한다.
+  ```
+  indexedDBFactory.createDB([,todoList])
+  ```
+- **매개변수** <p>
+  `todoList` : *(optional)* 초기값으로 대입할 todo들 정보가 들어있는 PlainTodo 배열
+- **반환값** <p>
+  IndexedDB 인스턴스
