@@ -1,7 +1,36 @@
 # `Type`
-- `PlainTodo` : Todo의 정보만을 담고 있는 Plain 객체 타입<p>
-- `InputTodo` : Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 타입
-
+## `PlainTodo`
+Todo의 정보만을 담고 있는 Plain 객체 타입<p>
+```
+  id: string; 
+  title: string; 
+  content: string; 
+  owner: string; 
+  importance: number; 
+  until: Date; 
+  from: Date; 
+  prev: string[]; 
+  next: string[]; 
+  elapsedTime: number;
+  lastPostponed: Date;
+  state: 'READY' | 'DONE' | 'WAIT';
+```
+## `InputTodo`
+Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입력용 타입
+```
+  id?: string; 
+  title?: string; 
+  content?: string; 
+  owner?: string; 
+  importance?: number; 
+  until?: Date | string; 
+  from?: Date | string; 
+  prev?: string[]; 
+  next?: string[]; 
+  elapsedTime?: number;
+  lastPostponed?: Date | string;
+  state?: 'READY' | 'DONE' | 'WAIT';
+```
 # `Class: TodoList`
 
 ## `createTodoList()`
