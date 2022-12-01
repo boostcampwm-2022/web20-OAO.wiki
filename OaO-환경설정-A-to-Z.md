@@ -8,15 +8,14 @@ yarn create vite client --template react-ts
 cd client
 ```
 
-![image.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3114e13e-4d30-4742-ace4-d02ffbff87e3/image.png)
+![image](https://user-images.githubusercontent.com/97649363/205108195-61c126d5-fab3-4e9f-8e7d-c3bf0dd161f3.png)
 
 ```bash
 yarn # client 내 패키지 설치
 ```
 
-![image (1).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0d15dac1-980d-4795-846c-25dd8c843e23/image_(1).png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8a3bef11-2ed8-4085-afd0-7c70c4776bcb/Untitled.png)
+![image](https://user-images.githubusercontent.com/97649363/205108254-829afd97-e915-4b70-99e6-7dfe1067bb6c.png)
+![image](https://user-images.githubusercontent.com/97649363/205108277-2ba73a00-1937-4186-94e3-f8787bc225c3.png)
 
 # 💡 기본 템플릿 파일 수정
 
@@ -67,7 +66,7 @@ export default App;
 
 ## ✔️ 결과 사진
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2299a5f5-4d28-4419-bea9-a43fdad610da/Untitled.png)
+![image](https://user-images.githubusercontent.com/97649363/205108345-3e4e1627-bdf9-4cf5-8767-6cfccf654827.png)
 
 # 💡 eslint, prettier 설정
 
@@ -305,7 +304,7 @@ yarn add -D ts-jest
 yarn ts-jest config:init
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d5b6a6da-8669-48f3-9829-e1c5b063a6eb/Untitled.png)
+![image](https://user-images.githubusercontent.com/97649363/205108420-b5853a0d-e054-4f2c-9607-06cc49a6348a.png)
 
 `jest.config.js` 파일이 생성된다. 
 
@@ -373,7 +372,7 @@ yarn ts-jest config:init
 
 ## ✔️ 폴더 및 파일
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ebf8e1c3-67bd-4ae9-ad0a-5f6270bbce54/Untitled.png)
+![image](https://user-images.githubusercontent.com/97649363/205108459-86e9abb5-a4d3-4bcc-92e4-4546270ed1c6.png)
 
 ## ✔️ `package.json`
 
