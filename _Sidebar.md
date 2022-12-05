@@ -199,5 +199,8 @@
     <li>
       <a href="https://docs.google.com/presentation/d/1_5fHkaxXns9uuwYJdpfhzsjFpYf7MOhKdHl4vgm5MPw/edit#slide=id.g174ffb64dfe_0_0">3주차</a>
     </li>
+    <li>
+      <a href="https://docs.google.com/presentation/d/1HTe2O2EhEApC_zzaBGXhgv0fsC4MgwWzmrW_MFZVOBA/edit?usp=sharing">4주차</a>
+    </li>
   </ul>
 </details>
