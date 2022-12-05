@@ -98,7 +98,19 @@ const Header = (): ReactElement => {
 
 ```
 
-- Link tag도 FE 상태가 날아가지 않음.
-- 다만, 페이지 이동 시 검증 등 추가 로직이 들어가거나, 어떤 함수의 결과로 페이지 이동이 발생해야 하면 useNavigate, 아닌 경우에는 Link tag를 사용
+- `react-router-dom`의 Link도 FE 상태가 날아가지 않음.
+```
+A <Link> is an element that lets the user navigate to another page by clicking or tapping on it.
+In react-router-dom, a <Link> renders an accessible <a> element with a real href that points to the resource it's linking to.
+This means that things like right-clicking a <Link> work as you'd expect.
+You can use <Link reloadDocument> to skip client side routing and let the browser handle the transition normally (as if it were an <a href>).
+```
+- Link Component는`<a href>`처럼 페이지 이동을 할 수 있도록 하며, **상태가 유지됨!**
+- 다만, 페이지 이동 시 검증 등 추가 로직이 들어가거나, 어떤 함수의 결과로 페이지 이동이 발생해야 하면 `useNavigate`, 아닌 경우에는 `Link` Component를 사용하는 것이 좋다.
 
-<img width="1061" alt="스크린샷 2022-11-25 오후 4 00 19" src="https://user-images.githubusercontent.com/39304306/203920734-62b6fc96-3de7-456b-a97d-7502cec0d779.png">
+<img width="500" alt="스크린샷 2022-11-25 오후 4 00 19" src="https://user-images.githubusercontent.com/39304306/203920734-62b6fc96-3de7-456b-a97d-7502cec0d779.png">
+
+
+- 참고자료
+  - https://reactrouter.com/en/main/components/link
+  - https://velog.io/@seokkitdo/React-Link-useNavigate
