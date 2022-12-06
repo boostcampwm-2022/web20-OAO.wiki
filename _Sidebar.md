@@ -93,6 +93,9 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API-%EA%B0%9C%EB%B0%9C%EA%B8%B0">TodoList API 개발기</a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%EC%9C%BC%EB%A1%9C-DB%EB%A5%BC-%EB%B0%94%EA%BF%94%EB%B3%B4%EC%9E%90">의존성 주입으로 DB를 바꿔보자</a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94-2%ED%83%84:-%EB%8F%8C%EC%95%84%EC%98%A8-%EC%A0%84%EC%B2%B4-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81,-%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C%EB%A1%9C-%EB%BF%8C%EC%88%98%EA%B8%B0">렌더링 최적화 2탄</a>
   </li>
   <li>
