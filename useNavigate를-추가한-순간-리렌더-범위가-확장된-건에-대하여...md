@@ -67,7 +67,7 @@ const Header = (): ReactElement => {
   ㄴ 범인 찾았습니다. [useNavigate custom하기](https://shallowdepth.online/posts/2022/04/why-usenavigate-hook-in-react-router-v6-triggers-waste-re-renders-and-how-to-solve-it/?utm_source=devto&utm_medium=canonical)
 
 
-### Link Tag 사용 시 리렌더 범위 축소되는 것 확인
+### Link Element 사용 시 리렌더 범위 축소되는 것 확인
 _- 감사합니다 준태님_
 
 ```tsx
