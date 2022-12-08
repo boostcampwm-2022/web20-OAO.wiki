@@ -102,6 +102,10 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Todo-%EC%83%81%EC%84%B8-%EC%A2%80-%EB%B4%A4%EB%8B%A4%EA%B3%A0-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%84%EC%B2%B4%EA%B0%80-%EC%9E%AC%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%90%98%EB%8A%94%EA%B1%B4%EC%9D%84-%EA%B3%A0%EC%B9%98%EA%B8%B0%F0%9F%98%8C">Todo 상세 좀 봤다고 테이블 전체가 재렌더링 되는건을 고치기😌
 </a>
   </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%90%81-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EC%83%81%EB%8C%80%EC%9C%84%EC%B9%98-%EA%B3%84%EC%82%B0%EC%9D%80-%EC%9D%B4%EC%83%81%ED%95%B4">🐁 마우스 상대위치 계산은 이상해
+</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
