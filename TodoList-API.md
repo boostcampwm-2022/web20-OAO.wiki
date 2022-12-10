@@ -37,13 +37,25 @@ Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입�
   direction: 'ASCEND' | 'DESCEND' | 'NONE';
 ```
 - **정렬 타입**
-  - `imminence` : Todo를 마감일이 오늘 이전, 오늘, 오늘 이후인지에 따라 그룹으로 묶은 뒤 그룹 순으로 정렬합니다. (오름차순
+  - `imminence` : Todo를 마감일이 오늘 이전, 오늘, 오늘 이후인지에 따라 그룹으로 묶은 뒤 그룹 순으로 정렬합니다.
   - `until` : Todo를 마감일 순으로 정렬합니다. 
   - `importance` : Todo를 중요도 순으로 정렬합니다. 
   - `lastPostponed` : Todo를 마지막으로 미룬(미룬적이 없다면 생성된) 일자 순으로 정렬합니다. 
-  - `title` : Todo를 제목순으로 정렬합니다. (ASCEND: a -> z)
+  - `title` : Todo를 제목순으로 정렬합니다.
 
 - **OaO 기본 정렬**
+  ```
+  const defaultCompareFunctions: SortCommand[] = [
+    { type: 'imminence', direction: 'ASCEND' },
+    { type: 'importance', direction: 'DESCEND' },
+    { type: 'until', direction: 'ASCEND' },
+    { type: 'lastPostponed', direction: 'ASCEND' },
+  ];
+  ```
+  - 마감일이 오늘 이전인지, 오늘인지, 오늘 이후인지의 순서에 따라 정렬합니다.
+  - 선행하는 정렬에서 같은 우선순위를 가진다면, 중요도가 높은 순서대로 정렬합니다.
+  - 선행하는 정렬에서 같은 우선순위를 가진다면, 마감일이 가까운 순서대로 정렬합니다.
+  - 선행하는 정렬에서 같은 우선순위를 가진다면, 미룬 일자(혹은 생성된 일자)가 가장 이른 순서대로 정렬합니다.
 
 # `Class: TodoList`
 
@@ -195,7 +207,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   todoList.getSortedListWithFilter(filter, compareArr)
   ```
 - **매개변수** <p>
-  `filter` : Todo를 인자로 받아 boolean을 반환하는 필터링 함수. filter 대입시 true가 반환되는 Todo만이 선별되어 최종 반환값에 포함된다. <p>
+  `filter` : Todo를 인자로 받아 boolean을 반환하는 필터링 함수. filter 대입시 true가 반환되는 Todo만이 선별되어 최종 반환값에 포함됩니다. <p>
   `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수의 **SortCommand** 타입으로 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. *빈 배열이 입력되면, OaO 서비스의 기본 정렬방식을 사용해 정렬합니다.*
 - **반환값** <p>
   정렬된 Todo들의 PlainTodo 배열
