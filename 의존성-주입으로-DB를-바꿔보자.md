@@ -58,6 +58,114 @@ export interface ITodoListDataBase {
 
 ## 메모리를 사용하던 구조를 DB 인터페이스의 구현체 형태로 분리해보자
 
+다음으로 기존에 TodoList Class에 정의해 놓았던 로직들을 DB 쪽으로 분리했다.
+이참에 기존에 TodoList에서 Array를 사용하고 있어 비효율적이었던 구조를 Map을 사용하는 구조로 바꾸어 성능 또한 높일 수 있었다! ***이처럼 여러 겹의 추상화 구조를 가지게 되니, 비효율적이던 기존 구조를 리팩터링하거나 수정하는데에 매우 편리하다는 것을 다시 한번 느꼈다!***
+
+이렇게 DB 인터페이스의 Memory 버전 구현체를 만들고 나서, 반대로 TodoList Class로 돌아가 기존의 로직들이 DB를 주입받고, DB의 메서드를 사용하게끔 수정하였다. 
+
+```
+export class MemoryDB implements ITodoListDataBase {
+  private readonly todoList: Map<string, Todo>;
+  constructor(todoList?: InputTodo[]) {
+    const newTodoList = todoList ?? [];
+    this.todoList = new Map(
+      newTodoList.map((el) => {
+        const newTodo = new Todo(el);
+        return [newTodo.id, newTodo];
+      }),
+    );
+  }
+
+  async get(id: string): Promise<PlainTodo | undefined> {
+    return this.todoList.get(id)?.toPlain();
+  }
+
+  async getAll(): Promise<PlainTodo[]> {
+    return [...this.todoList.values()].map((el) => el.toPlain());
+  }
+
+  async add(todo: InputTodo): Promise<PlainTodo[]> {
+    const newTodo = new Todo(todo);
+    this.todoList.set(newTodo.id, newTodo);
+    return [...this.todoList.values()].map((el) => el.toPlain());
+  }
+
+  async edit(id: string, todo: InputTodo): Promise<PlainTodo[]> {
+    if (!this.todoList.has(id)) throw new Error('ERROR: 수정하려는 ID의 Todo가 없습니다.');
+    const oldTodo = (await this.get(id)) as PlainTodo;
+    const newTodo = new Todo({ ...oldTodo, ...todo, id: oldTodo.id });
+    this.todoList.set(id, newTodo);
+    return [...this.todoList.values()].map((el) => el.toPlain());
+  }
+
+  async editMany(inputArr: Array<{ id: string; todo: InputTodo }>): Promise<PlainTodo[]> {
+    for (const el of inputArr) {
+      await this.edit(el.id, el.todo);
+    }
+    return [...this.todoList.values()].map((el) => el.toPlain());
+  }
+
+  async remove(id: string): Promise<PlainTodo[]> {
+    if (!this.todoList.has(id)) throw new Error('ERROR: 삭제하려는 ID의 Todo가 없습니다.');
+    this.todoList.delete(id);
+    return [...this.todoList.values()].map((el) => el.toPlain());
+  }
+}
+```
+
 ## Indexed DB를 사용하는 구현체를 추가로 구현해보자
+
+이제 첫번째 기능 확장을 할 차례이다. ***메모리만 사용할 수 있던 기존의 구조를 로컬에 데이터를 저장할 수 있는 웹 브라우저 표준 인터페이스인 Indexed DB를 사용하는 구조로 바꾸어 보았다!***
+
+이 부분을 구현하면서 굉장히 고무적이었던 부분은, ***잘 추상화된 구조 덕에 정말 새로운 DB를 도입하는데에 아무런 어려움도, 큰 오류나 버그도 없었다는 점이었다.*** 이리저리 수정하고 코드를 꼬아댈 필요 없이, 새로 구현하는 구현체에만 집중하니 매우 효율적이었다. 실제로 4시간여가 걸릴 것이라고 예상했던 구현 시간도, Indexed DB 자체를 조사한 초반 시간을 제외하면 거의 1시간 정도로 매우 빠른 시간 안에 구현할 수 있었다. 
+
+이렇게 의존성을 분리하고, 실제 구현체도 둘이나 만들어 놓고 나니, 다른 DB를 쓰거나, 서버를 구축해 서버 DB를 추가로 활용하게 되더라도 FE 쪽에서의 대응이 전혀 어렵지 않으리라는 자신이 들었다.
+
+```
+class IndexedDB implements ITodoListDataBase {
+  private readonly db: IDBPDatabase;
+  constructor(db: IDBPDatabase) {
+    this.db = db;
+  }
+
+  async get(id: string): Promise<PlainTodo | undefined> {
+    const result = await this.db.get(TABLE_NAME, id);
+    return result as PlainTodo | undefined;
+  }
+
+  async getAll(): Promise<PlainTodo[]> {
+    const result = await this.db.getAll(TABLE_NAME);
+    return result as PlainTodo[];
+  }
+
+  async add(todo: InputTodo): Promise<PlainTodo[]> {
+    const newTodo = new Todo(todo).toPlain();
+    await this.db.add(TABLE_NAME, newTodo);
+    return await this.getAll();
+  }
+
+  async edit(id: string, todo: InputTodo): Promise<PlainTodo[]> {
+    const oldTodo = (await this.get(id)) as PlainTodo;
+    const newTodo = new Todo({ ...oldTodo, ...todo, id: oldTodo.id }).toPlain();
+    await this.db.put(TABLE_NAME, newTodo);
+    return await this.getAll();
+  }
+
+  async editMany(inputArr: Array<{ id: string; todo: InputTodo }>): Promise<PlainTodo[]> {
+    for (const el of inputArr) {
+      await this.edit(el.id, el.todo);
+    }
+    return await this.getAll();
+  }
+
+  async remove(id: string): Promise<PlainTodo[]> {
+    await this.db.delete(TABLE_NAME, id);
+    return await this.getAll();
+  }
+}
+```
+
+## TodoList와 DB 초기화를 쉽게 해보자.
+
 
 ## 남아있는 숙제
