@@ -31,6 +31,11 @@ Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입�
   lastPostponed?: Date | string;
   state?: 'READY' | 'DONE' | 'WAIT';
 ```
+## `SortCommand`
+```
+  type: 'imminence' | 'until' | 'importance' | 'lastPostponed' | 'title';
+  direction: 'ASCEND' | 'DESCEND' | 'NONE';
+```
 
 # `Class: TodoList`
 
