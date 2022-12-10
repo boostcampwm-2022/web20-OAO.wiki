@@ -37,11 +37,11 @@ Todo의 입력을 위한 최소 프로퍼티 조건만을 가지고 있는 입�
   direction: 'ASCEND' | 'DESCEND' | 'NONE';
 ```
 - **정렬 타입**
-  - `imminence` : Todo를 마감일이 오늘 이전, 오늘, 오늘 이후인지에 따라 그룹으로 묶은 뒤 그룹 순으로 정렬합니다.
+  - `imminence` : Todo를 마감일이 오늘 이전, 오늘, 오늘 이후인지에 따라 그룹으로 묶은 뒤 그룹 순으로 정렬합니다. (오름차순
   - `until` : Todo를 마감일 순으로 정렬합니다. 
   - `importance` : Todo를 중요도 순으로 정렬합니다. 
   - `lastPostponed` : Todo를 마지막으로 미룬(미룬적이 없다면 생성된) 일자 순으로 정렬합니다. 
-  - `title` : Todo를 제목순으로 정렬합니다. 
+  - `title` : Todo를 제목순으로 정렬합니다. (ASCEND: a -> z)
 
 - **OaO 기본 정렬**
 
