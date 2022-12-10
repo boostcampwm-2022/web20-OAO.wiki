@@ -240,7 +240,7 @@ const topologySort = async (
 - 메모리 + 가독성 vs 동시성
     - 추후 데이터가 늘어났을 때 복잡도가 있는 비즈니스 로직을 실행시킨다는 가정하에 동시성을 달성할 필요가 있다.
 
-위에 있는 [인터페이스]()를 보면 전부 `Promise` 인스턴스를 반환하는 것을 알 수 있다.
+위에 있는 [인터페이스](https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API-%EA%B0%9C%EB%B0%9C%EA%B8%B0#%EB%82%B4%EB%B6%80-%EB%A1%9C%EC%A7%81%EA%B3%BC-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EB%AA%85%ED%99%95%ED%9E%88-%EA%B5%AC%EB%B6%84%ED%95%B4%EB%B3%B4%EC%9E%90)를 보면 전부 `Promise` 인스턴스를 반환하는 것을 알 수 있다.
 
 ## 구현과 사용 예시
 
