@@ -165,7 +165,27 @@ class IndexedDB implements ITodoListDataBase {
 }
 ```
 
-## TodoList와 DB 초기화를 쉽게 해보자.
+## TodoList와 DB 초기화를 쉽게 해보자
 
+여기까지 구현은 좋지만, DB의 생성은 일반적으로 비동기적으로 일어나기 때문에, 의존성 주입 과정이 번거롭다. 
+
+일단 JavaScript class constructor 안에서는 비동기 처리를 기다리지 못하기 때문에 초기화를 담당해줄 별도의 `TodoList.init()` 메서드를 구현했다. ***다음으로, 별도의 팩토리 함수를 따로 구현해 해당 함수를 호출하면 DB 생성을 기다리고, 이를 주입한 TodoList를 반환받을 수 있게끔 하면 기존에 생성자를 사용하는 것처럼 편안하게 초기화가 완료된 TodoList를 만들 수 있다!***
+
+```
+export const createTodoList = async (dbType: 'MemoryDB' | 'IndexedDB', todos?: InputTodo[]): Promise<TodoList> => {
+  if (dbType === 'MemoryDB') {
+    const mdb = new MemoryDB(todos);
+    const todoList = new TodoList(mdb);
+    return await todoList.init();
+  }
+  if (dbType === 'IndexedDB') {
+    const idbFactory = new IndexedDBFactory();
+    const idb = await idbFactory.createDB(todos);
+    const todoList = new TodoList(idb);
+    return await todoList.init();
+  }
+  throw new Error('ERROR: invalid DB type for TodoList');
+};
+```
 
 ## 남아있는 숙제
