@@ -318,7 +318,7 @@ DB와 연결하기 전 다음과 같은 고민들이 있었다.
         - 백엔드는 DB가 초기화 되어 있다.
         - localStorage를 사용한다면 문제 없겠지만 **메모리 혹은 IndexedDB는 초기화를 시켜줘야한다.**
     - 의존성 주입이 가능하도록 해야한다. configurable 해야한다
-        - 이에 관한 이야기는 다른 [개발일지]()에서 다루도록 하겠다.
+        - 이에 관한 이야기는 다른 [개발일지](https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%EC%9C%BC%EB%A1%9C-DB%EB%A5%BC-%EB%B0%94%EA%BF%94%EB%B3%B4%EC%9E%90)에서 다루도록 하겠다.
 
 그리고 다음과 같은 결론을 내렸다.
 
