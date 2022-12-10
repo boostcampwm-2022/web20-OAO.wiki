@@ -172,7 +172,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   ```
 - **매개변수** <p>
   `type` : 반환할 Todo 배열의 목적 상태값. `DONE`, `WAIT`, `READY` 중 하나. <p>
-  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수들이 **SortCommand*** 타입으로 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
+  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수들이 **SortCommand** 타입으로 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. *빈 배열이 입력되면, OaO 서비스의 기본 정렬방식을 사용해 정렬합니다.*
 - **반환값** <p>
   정렬된 Todo들의 PlainTodo 배열
 
@@ -183,7 +183,7 @@ Active Todo의 상태를 `DONE`으로 변경하고, 해당 변경사항이 적�
   ```
 - **매개변수** <p>
   `filter` : Todo를 인자로 받아 boolean을 반환하는 필터링 함수. filter 대입시 true가 반환되는 Todo만이 선별되어 최종 반환값에 포함된다. <p>
-  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수의 **SortCommand*** 타입으로 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. 
+  `compareArr` : 반환한 Todo 배열의 정렬에 사용할 비교 함수의 **SortCommand** 타입으로 들어있는 배열. index가 작은 비교함수가 더 우선순위가 높은 정렬 방식이 됩니다. *빈 배열이 입력되면, OaO 서비스의 기본 정렬방식을 사용해 정렬합니다.*
 - **반환값** <p>
   정렬된 Todo들의 PlainTodo 배열
 
