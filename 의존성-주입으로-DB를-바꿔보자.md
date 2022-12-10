@@ -39,6 +39,23 @@ OaO의 근본은 Todo 앱! 이를 위해서 Todo 데이터를 관리하는 시�
 
 ## DB 인터페이스를 먼저 정의해보자
 
+어떤 구조를 택할 것인지 정했으니, DB 인터페이스를 먼저 설계했다.
+
+기존의 TodoList API 로직 중에서, 가장 기본적이고 범용적인 CRUD 메서드만을 설계했으며, update와 read 관련 메서드는 다수에 동시에 접근하는 경우가 꽤 있을 것이라 생각해 한번에 여러 데이터에 접근하는 메서드도 별도로 정의했다. 
+
+```
+export interface ITodoListDataBase {
+  get: (id: string) => Promise<PlainTodo | undefined>;
+  getAll: () => Promise<PlainTodo[]>;
+  add: (todo: InputTodo) => Promise<PlainTodo[]>;
+  edit: (id: string, todo: InputTodo) => Promise<PlainTodo[]>;
+  editMany: (inputArr: Array<{ id: string; todo: InputTodo }>) => Promise<PlainTodo[]>;
+  remove: (id: string) => Promise<PlainTodo[]>;
+}
+```
+
+> **고민 1** <p> 한가지 걸리는 점은, 결국 인터페이스는 모든 DB에서 동일한 형상을 가지고 있어야 하는데, 특정 DB에서 특별히 더 빠른 특수한 요청 케이스가 있다면 어떻게 해야할까 하는 점이다. <p>예를 들어, 우리 서비스에서는 Todo의 선후관계에 순환참조가 없는지 테스트가 필요하다. 만약 rDB를 사용한다면 단순히 전체 목록을 조회해서 별도의 로직으로 가공하겠지만, graphDB를 사용한다면 graph 형식에 맞게 더 효율적인 접근법이 DB 자체에서 제공될지도 모른다. <p>이경우 같은 메서드를 사용할 수 없고, DB 인터페이스를 사용하는 쪽에서도 구분하여 사용할 수 없다. 이를 해결하는, 인터페이스는 동일하지만 각자의 개성을 살릴 수 있는 방법에는 무엇이 있을까?
+
 ## 메모리를 사용하던 구조를 DB 인터페이스의 구현체 형태로 분리해보자
 
 ## Indexed DB를 사용하는 구현체를 추가로 구현해보자
