@@ -54,6 +54,8 @@ const topologySort = async (
 
 - 실제 사용할 때는 인터페이스를 타입으로 받는다!
 
+추가적으로, MDN처럼 [API문서](https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API)까지 작성해 좀 더 상세한 정보를 제공했다.
+
 ## 비동기
 
 자바스크립트는 싱글 스레드 언어이다.
@@ -70,7 +72,7 @@ const topologySort = async (
 - 메모리 + 가독성 vs 동시성
     - 추후 데이터가 늘어났을 때 복잡도가 있는 비즈니스 로직을 실행시킨다는 가정하에 동시성을 달성할 필요가 있다.
 
-위에 있는 인터페이스(링크 추가 예정)를 보면 전부 `Promise` 인스턴스를 반환하는 것을 알 수 있다.
+위에 있는 [인터페이스](https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API-%EA%B0%9C%EB%B0%9C%EA%B8%B0#%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%95%EC%9D%98)를 보면 전부 `Promise` 인스턴스를 반환하는 것을 알 수 있다.
 
 ## 구현과 사용 예시
 
