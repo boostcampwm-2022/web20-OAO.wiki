@@ -43,7 +43,7 @@ OaO의 근본은 Todo 앱! 이를 위해서 Todo 데이터를 관리하는 시�
 
 기존의 TodoList API 로직 중에서, 가장 기본적이고 범용적인 CRUD 메서드만을 설계했으며, update와 read 관련 메서드는 다수에 동시에 접근하는 경우가 꽤 있을 것이라 생각해 한번에 여러 데이터에 접근하는 메서드도 별도로 정의했다. 
 
-```
+```tsx
 export interface ITodoListDataBase {
   get: (id: string) => Promise<PlainTodo | undefined>;
   getAll: () => Promise<PlainTodo[]>;
@@ -61,7 +61,7 @@ export interface ITodoListDataBase {
 
 이렇게 DB 인터페이스의 Memory 버전 구현체를 만들고 나서, 반대로 TodoList Class로 돌아가 기존의 로직들이 DB를 주입받고, DB의 메서드를 사용하게끔 수정하였다. 
 
-```
+```tsx
 export class MemoryDB implements ITodoListDataBase {
   private readonly todoList: Map<string, Todo>;
   constructor(todoList?: InputTodo[]) {
@@ -119,7 +119,7 @@ export class MemoryDB implements ITodoListDataBase {
 
 이렇게 의존성을 분리하고, 실제 구현체도 둘이나 만들어 놓고 나니, 다른 DB를 쓰거나, 서버를 구축해 서버 DB를 추가로 활용하게 되더라도 FE 쪽에서의 대응이 전혀 어렵지 않으리라는 자신이 들었다.
 
-```
+```tsx
 class IndexedDB implements ITodoListDataBase {
   private readonly db: IDBPDatabase;
   constructor(db: IDBPDatabase) {
@@ -169,7 +169,7 @@ class IndexedDB implements ITodoListDataBase {
 
 일단 JavaScript class constructor 안에서는 비동기 처리를 기다리지 못하기 때문에 초기화를 담당해줄 별도의 `TodoList.init()` 메서드를 구현했다. ***다음으로, 별도의 팩토리 함수를 따로 구현해 해당 함수를 호출하면 DB 생성을 기다리고, 이를 주입한 TodoList를 반환받을 수 있게끔 하면 기존에 생성자를 사용하는 것처럼 편안하게 초기화가 완료된 TodoList를 만들 수 있다!***
 
-```
+```tsx
 export const createTodoList = async (dbType: 'MemoryDB' | 'IndexedDB', todos?: InputTodo[]): Promise<TodoList> => {
   if (dbType === 'MemoryDB') {
     const mdb = new MemoryDB(todos);
