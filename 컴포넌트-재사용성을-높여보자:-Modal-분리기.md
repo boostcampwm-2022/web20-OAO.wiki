@@ -28,7 +28,7 @@
 ### 1. 추상화
 - TableModal을 EditModal, CreateModal로 분리하여 불필요한 분기를 없앰.
   - 기존에는 Edit, Create를 한 컴포넌트에서 수행했기 때문에 로직 중에 `if`로 분기하는 부분이 매우 많았음.
-  - 단적인 예로, modalType에 따라 제목을 분기하여 처리하는 useEffect를 사용했는데, 타입별 분리를 통해 **제목을 props로 전환**할 수 있었다.
+  - 단적인 예로, 부끄럽지만 기존 modal에서는 modalType에 따라 제목을 분기하여 처리하는 useEffect를 사용했는데, 타입별 분리를 통해 **제목을 props로 전환**할 수 있었다.
 ```tsx
   useEffect(() => {
     if (modalType === create) {
@@ -41,6 +41,8 @@
     setModalHeader(none);
   }, [modalType]);
 ```
+
+
 ### 2. 의존성 관리
 > 의존성 관리의 가장 큰 줄기는 불필요한 의존성을 제거하거나 약화시키고, 불가피하게 강하게 의존되는 요소들은 가깝게 두는 것에 있다.
 
@@ -84,12 +86,26 @@ export default memo(Modal);
 ### 3. Custom Hook으로 비즈니스 로직 분리
 - 컴포넌트에서 Todo 변경 시 update를 위해 수행하던 로직을 Custom Hook (`useModalComplete.ts`)로 분리했다.
 - 이에 따라, CreateModal, EditModal은 Modal에 `action`을 전달하여 각각의 역할에 맞는 submit action을 수행할 수 있도록 하였다.
+- 아래는 CreateModal을 간략화한 예시이다.
+
 ```tsx
-const [setComplete] = useModalComplete(MODAL_CREATE);
+const CreateModal = () => {
+  const [setComplete] = useModalComplete(MODAL_CREATE);
+
+  return (
+    <CreateModal>
+      <Modal action={setComplete} />
+    </CreateModal>
+  )
+};
 ```
+
 
 <img width="600" alt="스크린샷 2022-12-14 오후 8 45 51" src="https://user-images.githubusercontent.com/39304306/207586904-178c3adf-16aa-4a85-b8ab-5006609e1b03.png">
 
+
+## 다이어그램 페이지에 새로운 Modal을 도입한 팀원 A의 생생 리얼 후기
+![스크린샷 2022-12-14 오후 9 53 00](https://user-images.githubusercontent.com/39304306/207600388-36f43254-724a-41c1-80c0-32840d12f18d.png)
 
 ## PR 구경하기
 [FEAT: modal component 분리](https://github.com/boostcampwm-2022/web20-OAO/pull/227)
