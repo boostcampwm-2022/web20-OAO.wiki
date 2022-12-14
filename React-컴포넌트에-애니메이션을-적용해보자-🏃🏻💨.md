@@ -69,7 +69,35 @@
   
 - **언젠가 변화 상태가 스스로 변해야 한다**
   - 요소가 `mount=생성` 변화상태이거나, `unmount=제거` 변화상태라면 입력 데이터의 변화가 없어도 언젠가 트랜지션이 완료되면 스스로 상태를 `idle=불변`으로 업데이트 하거나, 스스로를 전체 상태리스트에서 제거해야한다.
-
+  - `mount` 요소의 경우, 일단 `mount` 상태를 적용해서 초기 style 값을 주고, `setTimeout`으로 직후에 바로 `idle` 상태를 적용해서 트랜지션이 일어나게 했다. (`transition-duration`이 style에 정의도어 있으므로, 생성 직후에 초기값을 주입하고, 바로 변화 목표값을 주입하면 duration대로 변화가 일어난다.)
+    ```ts
+      mountData.forEach(([key, value]) => {
+        const target = resultTransitionData.get(key);
+        if (target !== undefined) clearTimeout(target.timeout);
+        const timeout = setTimeout(() => {
+          setTransitionData((prev) => {
+            const newState = new Map([...prev]);
+            newState.set(key, { aniState: 'idle', props: value });
+            return newState;
+          });
+        }, 0);
+        resultTransitionData.set(key, { aniState: 'mount', props: value, timeout });
+      });
+    ```
+  - `unmount=제거` 요소의 경우, `unmount` 상태를 적용해서 제거되는 목표 style을 적용시켜서 `idle` style에서 `unmount` style로 트랜지션이 발생하도록 했다. `unmount` 요소의 경우 트랜지션이 끝난 이후에는 전체 데이터 리스트에서 제거되어야 하므로, 트랜지션 시간 이후에 스스로 전체 목록에서 제거되도록 `setTimeout`을 설정해 주었다.
+    ```ts
+      unmountData.forEach(([key, value]) => {
+        const target = resultTransitionData.get(key);
+        if (target !== undefined) clearTimeout(target.timeout);
+        const timeout = setTimeout(() => {
+          setTransitionData((prev) => {
+            const newState = new Map([...prev]);
+            newState.delete(key);
+            return newState;
+          });
+      }, duration);
+      resultTransitionData.set(key, { aniState: 'unmount', props: value, timeout });
+    ```
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 
 ### 개선 또 개선!
