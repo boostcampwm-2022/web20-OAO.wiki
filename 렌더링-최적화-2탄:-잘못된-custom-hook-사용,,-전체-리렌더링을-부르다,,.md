@@ -23,10 +23,10 @@ but every time you use a custom Hook, <u>all state and effects inside of it are 
 ## 해결 방법
 - Jotai, useMemo, React.memo를 활용하여 **소요시간에 영향을 받는 부분만 렌더링되도록** 설정
 
-### 의사결정 과정
+### 해결 과정
 - 리렌더링 문제를 해결하기 위해 설계된 Jotai 라이브러리를 활용해보기로 했다.
   - `setTimerAtom`를 활용하여 timer를 제어하는 부분을 props로 내릴 필요 없이, 컴포넌트 단에서 호출하여 사용할 수 있도록 수정.
-- 이에 따라, 각종 상태를 가지고 있는 불필요한 useTodoList hook을 지워버림.
+- 이에 따라, Main에서 props로 내려주는 각종 상태를 가지고 있는 불필요한 useTodoList hook을 지울 수 있었음.
 
 
 ```ts
