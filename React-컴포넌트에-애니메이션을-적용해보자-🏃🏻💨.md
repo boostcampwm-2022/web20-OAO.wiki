@@ -31,13 +31,16 @@
 - **현재 데이터 저장 방식의 문제**
 
   ![State Structure without Animation](https://user-images.githubusercontent.com/13706388/207543896-5e3c6944-0dff-46b0-93ee-4bc9cc2ed2f3.png)
-  
-  - 지금은 
+
+  - 기존에는 `TodoList API`에서 받아온 데이터를 다이어그램을 그리기 위한 데이터로 변환하고, 그 데이터를 직접 `<Diagram>` 컴포넌트에 상태로 보관했다.
+  - 그리고 상태로 저장된 데이터를 `.map()`으로 JSX 컴포넌트로 변환해서 여러 다이어그램 요소들을 그려주게 된다.
+  - ***하지만 이렇게 데이터를 바로 상태로 보관을 하면, 새로운 요소가 추가되거나 삭제되는 것을 `<Diagram>` 컴포넌트는 전혀 모르므로, 생성이나 제거 등의 변화를 추적할 수 없다!***
 
 - **변화를 고려한 데이터 저장 방식**
 
   ![State Structure considering Animation](https://user-images.githubusercontent.com/13706388/207543900-1a9792a0-df50-40c6-a4e3-aa00474b237e.png)
 
+  - 
 
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
