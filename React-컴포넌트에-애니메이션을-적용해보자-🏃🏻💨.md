@@ -9,8 +9,7 @@
 - 앞으로 다이어그램 뷰 내에서도 Todo를 생성, 수정하고, 선후관계도 즉석에서 추가, 제거가 가능한 기능을 추가할 예정이다.
 
 ### 🤔하지만 뭔가 부족한걸...?
-
-![0 NoAnimation](https://user-images.githubusercontent.com/13706388/207528719-10c6fc90-653a-46db-b1a7-63c92a816437.gif)
+<img src="https://user-images.githubusercontent.com/13706388/207528719-10c6fc90-653a-46db-b1a7-63c92a816437.gif" />
 
 - 다이어그램 뷰에 표시되는 Todo의 목록이 바뀔 때 어떤 변화가 일어나는 것인지 알기가 어렵다.
 - 지금은 이미 완료된 Todo 표기를 바꿀 때만 이런 트랜지션이 있지만, 다이어그램 뷰 내에서 추가, 삭제, 편집이 가능하다면 어떤 변화가 일어난 것인지 사용자에게 보여주어야 사용자가 자신의 입력 제대로 반영된 것인지 판단하기 쉽다.
@@ -19,8 +18,7 @@
 ## 다이어그램에 애니메이션을 넣어보자
 
 ### 일단 `CSS transition` 옵션부터 넣어보자
-
-![1 TransitionOnly](https://user-images.githubusercontent.com/13706388/207528748-4a1bb5d0-9738-4649-b701-f222df6b2c92.gif)
+<img src="https://user-images.githubusercontent.com/13706388/207528748-4a1bb5d0-9738-4649-b701-f222df6b2c92.gif" />
 
 - `TodoBlock` 컴포넌트와 `TodoVertex` 컴포넌트의 스타일에 `transition: transform 1s`를 추가했다. 
 - 기본적으로 리액트에서 `Array.map`을 통해 생성된 컴포넌트들은 `key`값을 통해서 동일 컴포넌트인지 판별이 되므로, 표시 데이터 변화 전과 후 모두에 존재하는 컴포넌트들은 그 위치가 자연스럽게 트랜지션 애니메이션이 적용되는 것을 확인할 수 있다.
@@ -125,7 +123,8 @@
         resultTransitionData.set(key, { aniState: 'unmount', props: value, timeout });
       ```
 ### 🤗 구현한 결과를 한번 다이어그램 뷰에 적용해보자
-![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
+<img src="https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif" />
+
 - 결과물을 다이어그램 뷰에 적용시켜 보았다. 생성, 제거 트랜지션은 단순하게 opacity값만을 조정했다.
 - ***의도한 대로, Todo Block과 Vertex가 생성되고 추가할 때에 뿅 나타나는 것이 아니라 투명도가 변하면서 서서히 나타나고 서서히 없어지게 구현이 잘 되었다!***
 
@@ -136,9 +135,31 @@
     - Vertex가 새로 생성되었을 때, `mount` 상태의 초기 시작점/도착점 위치는 ***이전 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 새로 생겼으므로 스스로의 이전 위치는 존재하지 않는다.)
     - Vertex가 제거 될 때, `unmount` 상태의 초기 시작점/도착점 위치는 ***이후 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 제거될 것이므로 스스로의 이후 위치 정보는 존재하지 않는다.)
 
-  ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
-  ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
+  <div style="text-align: center;">
+    <img src="https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif" width=400/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif" width=400/>
+  </div>
+
+  - ***Vertex가 자신만의 정보뿐만 아니라 Todo Block의 정보까지 참조하도록 코드를 수정하니, Vertex가 생성, 삭제 시에도 자신과 연관된 Todo Block을 잘 쫓아다니는 것을 확인할 수 있다!***
+  - 이후 다이어그램 뷰의 편집기능을 추가했을 때도, 별도의 코드 수정 없이 편집기능과도 잘 연동되어 트랜지션이 일어나는 것을 확인했다.
 
 - **가끔씩 애니메이션이 스킵되는 문제가 있다?**
-![5 EditAnimationWithBug](https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif)
-![6 EditAnimationWithoutBug](https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif)
+  - 아래의 왼쪽 영상을 보면, 가끔씩 새 Todo Vertex가 생성 될 때에 애니메이션이 제대로 적용되지 않고 뿅하고 요소가 생성되는 것을 확인할 수 있다. 
+    - Vertex의 연결은 물론, opacity 또한 처음부터 1로 뚜렷하게 나타는 것으로 보아 아예 `mount` 변화상태가 적용되지 않고, 즉시 `idle`로 덮어씌워지는 것으로 보인다.
+    - ***팀원들과 함께 분석해본 결과, 렌더링 시간이 오래걸려서 상태 업데이트를 하는 `setTimeout(,0)`이 실제 렌더링이 일어나기 전에 호출된 것으로 보인다. 즉, 리액트가 `mount` 상태를 적용된 결과를 렌더링하는 도중에 eventLoop이 한바퀴 돌았고, 화면 표시 전에 `setTimeout`으로 인해 상태가 다시 `idle`로 덮어씌워졌다는 것이다***
+
+  - 이를 해결하기 위해서는 여러가지 접근법이 제안되었다.
+    - `onTransitionEnd` 이벤트 이용하기 (`unmount`의 경우)
+      - 컴포넌트에 직접 `onTransitionEvent`의 이벤트 핸들러를 달아서 다음 상태를 적용시켜주는 방법. `onTransitionEvent`가 끝난 트랜지션의 종류 또한 `event` 인자에 넣어서 넘겨주기 때문에 가장 정확한 방법일 듯 하다. 
+      - 게다가 변화 상태가 업데이트 될 때에 `onTransitionEvent`도 바꿔 달아주므로 앞서 있었던 `clearTimeout`과 같은 불편한 과정이 필요하지 않다.
+      - 또한, transition 시간을 style 한군데에서만 조절할 수 있다는 것도 커다란 장점이다. 
+    - `useEffect` 이용하기 (`mount`의 경우)
+      - 생성 이전에 값이 덮어씌워지므로, 생성 하자마자 값을 바꿔주려면 `useEffect`가 가장 적절해보인다.
+      - 하지만 이런 방식의 사용이 가능한지, 리액트 렌더링 과정에서 `useEffect`의 호출시점이 실제 paint이후인지 명확하지 않아 추가적인 공부와 실험이 필요하다.
+    - `setTimeout`의 duration 더 주기 
+      - 가장 무식하지만 수정이 가장 없기에 일단 채용한 방식
+      - 
+  <div style="text-align: center;">
+    <img src="https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif" width=400/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif" width=400/>
+  </div>
