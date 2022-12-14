@@ -1,8 +1,9 @@
 # OAO!
 
 <div style="text-align: center;">
-  <img src="https://user-images.githubusercontent.com/39304306/207286994-3cbeaec4-9d80-4101-94e4-706b656bb516.png" />
+  <img src="https://user-images.githubusercontent.com/13706388/207525168-e3bedb00-a217-41a3-b241-bd636aa9c634.png" />
 </div>
+
 
 ## 😎 팀원 소개
 
