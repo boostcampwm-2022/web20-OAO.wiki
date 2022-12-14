@@ -41,8 +41,10 @@
   ![State Structure considering Animation](https://user-images.githubusercontent.com/13706388/207543900-1a9792a0-df50-40c6-a4e3-aa00474b237e.png)
 
   - 요소의 추가, 삭제를 추적하려면 데이터를 바로 상태로 보관하는 것이 아니라, 어떤 데이터가 새로 생겼고, 없어졌는지를 판별하고, 판별 결과와 정보들을 묶고 그 결과의 합집합을 통째로 상태로 저장해 두어야 한다.
-  - 
+  - 이렇게 저장을 한 뒤, 새로 생겨나는 요소들은 생성 트랜지션(애니메이션)을, 없어지는 요소들은 제거 트랜지션(애니메이션)을 적용시켜주면 생성, 제거 애니메이션을 구현할 수 있다.
+  - ***변경 이전과 이후 데이터의 합집합을 변화상태(생성, 삭제, 불변)와 함께 보관하면 요소들의 변화 추적이 가능하므로, 애니메이션을 넣을 수 있을 것이다!***
 
+### 실제로 생성, 제거 애니메이션을 구현해보자
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
 ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
