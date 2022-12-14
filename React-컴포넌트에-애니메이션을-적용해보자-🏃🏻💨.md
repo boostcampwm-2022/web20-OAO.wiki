@@ -45,7 +45,7 @@
   - ***변경 이전과 이후 데이터의 합집합을 변화상태(생성, 삭제, 불변)와 함께 보관하면 요소들의 변화 추적이 가능하므로, 애니메이션을 넣을 수 있을 것이다!***
 
 ### 실제로 요소 상태 추적 로직을 구현해보자
-- **일단 기존 상태와 새로운 상태를 받아서 요소들의 변화를 추적해보자.**
+- **일단 기존 상태와 새로운 상태를 받아서 요소들의 변화를 추적해보자**
   ```ts
     const mountData = [...incomingData].filter(([key]) => !currentData.has(key));
     const idleData = [...incomingData].filter(([key]) => currentData.has(key));
@@ -72,32 +72,59 @@
   - `mount` 요소의 경우, 일단 `mount` 상태를 적용해서 초기 style 값을 주고, `setTimeout`으로 직후에 바로 `idle` 상태를 적용해서 트랜지션이 일어나게 했다. (`transition-duration`이 style에 정의도어 있으므로, 생성 직후에 초기값을 주입하고, 바로 변화 목표값을 주입하면 duration대로 변화가 일어난다.)
     ```ts
       mountData.forEach(([key, value]) => {
-        const target = resultTransitionData.get(key);
-        if (target !== undefined) clearTimeout(target.timeout);
-        const timeout = setTimeout(() => {
+        setTimeout(() => {
           setTransitionData((prev) => {
             const newState = new Map([...prev]);
             newState.set(key, { aniState: 'idle', props: value });
             return newState;
           });
         }, 0);
-        resultTransitionData.set(key, { aniState: 'mount', props: value, timeout });
+        resultTransitionData.set(key, { aniState: 'mount', props: value });
       });
     ```
   - `unmount=제거` 요소의 경우, `unmount` 상태를 적용해서 제거되는 목표 style을 적용시켜서 `idle` style에서 `unmount` style로 트랜지션이 발생하도록 했다. `unmount` 요소의 경우 트랜지션이 끝난 이후에는 전체 데이터 리스트에서 제거되어야 하므로, 트랜지션 시간 이후에 스스로 전체 목록에서 제거되도록 `setTimeout`을 설정해 주었다.
     ```ts
       unmountData.forEach(([key, value]) => {
-        const target = resultTransitionData.get(key);
-        if (target !== undefined) clearTimeout(target.timeout);
-        const timeout = setTimeout(() => {
+        setTimeout(() => {
           setTransitionData((prev) => {
             const newState = new Map([...prev]);
             newState.delete(key);
             return newState;
           });
       }, duration);
-      resultTransitionData.set(key, { aniState: 'unmount', props: value, timeout });
+      resultTransitionData.set(key, { aniState: 'unmount', props: value });
     ```
+- **변화 중인 요소가 또 변화한다면, 기존 timeout을 제거해야 한다**
+  - 만약 `unmount` 중인 데이터가 다시 입력되어서 `mount`가 된다면, 그냥 상태를 `mount`로 만드는 것으로는 불충분하다. <p> ***앞선 `unmount` 업데이트 과정에서 일정 시간 후에 스스로를 전체 데이터 리스트에서 제거하도록 `setTimeout`을 설정해 두었으므로, `mount`가 된 이후에 갑자기 요소가 사라져버리게 된다!***
+  -  따라서 `setTimeout`을 설정할 때에, 해당 timeout을 데이터와 함께 저장해 두었다가, 다른 `setTimeout`을 신규 등록해야 하는 차례가 오면 `clearTimeout`으로 이전에 등록했던 timeout을 제거해주도록 코드를 추가했다.
+      ```ts
+        mountData.forEach(([key, value]) => {
+          const target = resultTransitionData.get(key);
+          if (target !== undefined) clearTimeout(target.timeout);
+          const timeout = setTimeout(() => {
+            setTransitionData((prev) => {
+              const newState = new Map([...prev]);
+              newState.set(key, { aniState: 'idle', props: value });
+              return newState;
+            });
+          }, 0);
+          resultTransitionData.set(key, { aniState: 'mount', props: value, timeout });
+        });
+      ```
+      ```ts
+        unmountData.forEach(([key, value]) => {
+          const target = resultTransitionData.get(key);
+          if (target !== undefined) clearTimeout(target.timeout);
+          const timeout = setTimeout(() => {
+            setTransitionData((prev) => {
+              const newState = new Map([...prev]);
+              newState.delete(key);
+              return newState;
+            });
+        }, duration);
+        resultTransitionData.set(key, { aniState: 'unmount', props: value, timeout });
+      ```
+### 구현한 결과를 한번 다이어그램 뷰에 적용해보자
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 
 ### 개선 또 개선!
