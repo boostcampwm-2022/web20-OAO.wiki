@@ -72,12 +72,6 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%94%A5-CI-CD-%EC%A0%81%EC%9A%A9%EA%B8%B0-with-release-%EC%9E%90%EB%8F%99%ED%99%94-%F0%9F%94%A5">OAO! CI CD 적용기 with release 자동화</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%A5%A9-%EA%B0%80%EB%A3%A8%EB%A1%9C-%EB%90%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%8B%B8%EC%84%9C-%EB%93%9C%EC%85%94%EB%B3%B4%EC%85%A8%EC%8A%B5%EB%8B%88%EA%B9%8C">🥩 가루로 된 테스트에 테스트를 싸서 드셔보셨습니까</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9A%B0%EB%8B%B9%ED%83%95%ED%83%95-TDD-%EC%A0%81%EC%9A%A9%EA%B8%B03%3A-%EA%B0%92-%EC%9D%BC%EC%B9%98%ED%98%95-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9D%98-%EB%B3%B5%EC%88%98/_edit">우당탕탕 TDD 적용기3: 값 일치형 테스트의 복수</a>
-  </li>
-  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/useNavigate%EB%A5%BC-%EC%B6%94%EA%B0%80%ED%95%9C-%EC%88%9C%EA%B0%84-%EB%A6%AC%EB%A0%8C%EB%8D%94-%EB%B2%94%EC%9C%84%EA%B0%80-%ED%99%95%EC%9E%A5%EB%90%9C-%EA%B1%B4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC..">useNavigate를 추가한 순간 리렌더 범위가 확장된 건에 대하여</a>
   </li>
   <li>
