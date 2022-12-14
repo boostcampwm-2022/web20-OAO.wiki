@@ -1,13 +1,13 @@
 # React 컴포넌트에 애니메이션을 적용해보자 🏃🏻💨
 
 ## 현재까지의 상황
-### 🧐다이어그램 뷰 구현 상황
+### 🧐 다이어그램 뷰 구현 상황
 - 사용자가 추가한 Todo들의 선후관계를 플로우차트 형태로 보여주는 다이어그램 뷰를 구현했다.
 - 다이어그램 뷰의 X축은 전체적인 우선순위 순으로 정렬되고, Y축은 Todo간 선후관계의 위계를 나타낸다. (선후관계가 있다면, 나중에 해야하는 Todo의 Y 위치가 더 크다)
 - 토글 버튼을 통해서 다이어그램에 이미 완료된 Todo도 함께 표시할지, 아직 하지 않은 Todo들만 표시할지 결정할 수 있다.
 - 앞으로 다이어그램 뷰 내에서도 Todo를 생성, 수정하고, 선후관계도 즉석에서 추가, 제거가 가능한 기능을 추가할 예정이다.
 
-### 🤔하지만 뭔가 부족한걸...?
+### 🤔 하지만 뭔가 부족한걸...?
 ![0 NoAnimation](https://user-images.githubusercontent.com/13706388/207528719-10c6fc90-653a-46db-b1a7-63c92a816437.gif)
 ![1 TransitionOnly](https://user-images.githubusercontent.com/13706388/207528748-4a1bb5d0-9738-4649-b701-f222df6b2c92.gif)
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
