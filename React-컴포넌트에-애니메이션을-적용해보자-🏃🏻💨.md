@@ -14,6 +14,11 @@
 ## 다이어그램에 애니메이션을 넣어보자
 ### 일단 `CSS transition` 옵션부터 넣어보자
 ![1 TransitionOnly](https://user-images.githubusercontent.com/13706388/207528748-4a1bb5d0-9738-4649-b701-f222df6b2c92.gif)
+- `TodoBlock` 컴포넌트와 `TodoVertex` 컴포넌트의 스타일에 `transition: transform 1s`를 추가했다. 
+- 기본적으로 리액트에서 `Array.map`을 통해 생성된 컴포넌트들은 `key`값을 통해서 동일 컴포넌트인지 판별이 되므로, 표시 데이터 변화 전과 후 모두에 존재하는 컴포넌트들은 그 위치가 자연스럽게 트랜지션 애니메이션이 적용되는 것을 확인할 수 있다.
+- ***하지만 기존에 없었던 컴포넌트가 생기거나 있었던 컴포넌트가 없어지는 경우, 그냥 추적할 객체 자체가 없었거나 사라지므로 애니메이션 없이 갑자기 Todo Block이나 Vertex가 사라지는 것을 확인할 수 있다.***
+
+### 생성되고 삭제되는 컴포넌트를 어떻게 추적할 수 있을까?
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
 ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
