@@ -20,7 +20,7 @@
 > 매우 많은 컴포넌트를 수정해야 하는 경우, 또는 해당 변경 사항이 생겼을 때 어떤 컴포넌트를 수정해야 하는지 분명하게 알 수 없는 경우 의존성 관리를 해야 한다.
 
 - 불행하게도 TableModal은 재사용이 어려울뿐만 아니라, 새로운 input이 생겼을 때 수정하는 부분에 대한 부담도 커져버렸다.
-- 혹은 table 외의 다른 페이지에서 사용이 복잡한 상황이 되어버렸다.
+- 또한 table 외의 다른 페이지에서 사용이 복잡해졌고, 새로운 형태의 Modal 개발 시 처음부터 Modal을 선언해야 하는 문제가 생겼다.
 
 
 ## 그러면 컴포넌트를 어떻게 나누면 좋을까?
@@ -41,7 +41,8 @@
     setModalHeader(none);
   }, [modalType]);
 ```
-
+- 이러한 EditModal, CreateModal의 상위에 모달이라면 꼭 필요한 기능들을 `<Modal>`로 분리했다.
+  - Style 코드들, Overlay 및 Overlay 클릭 이벤트들
 
 ### 2. 의존성 관리
 > 의존성 관리의 가장 큰 줄기는 불필요한 의존성을 제거하거나 약화시키고, 불가피하게 강하게 의존되는 요소들은 가깝게 두는 것에 있다.
@@ -83,7 +84,8 @@ const Modal = ({ modalHeader, action, setIsModalOpen, children }: ModalProps): R
 export default memo(Modal);
 ```
 
-### 3. Custom Hook으로 비즈니스 로직 분리
+### 3. Custom Hook, util 파일로 비즈니스 로직 분리
+- 먼저, validation check 등 컴포넌트 내부에 없어도 되는 로직을 util 파일로 분리했다.
 - 컴포넌트에서 Todo 변경 시 update를 위해 수행하던 로직을 Custom Hook (`useModalComplete.ts`)로 분리했다.
 - 이에 따라, CreateModal, EditModal은 Modal에 `action`을 전달하여 각각의 역할에 맞는 submit action을 수행할 수 있도록 하였다.
 - 아래는 CreateModal을 간략화한 예시이다.
@@ -106,6 +108,8 @@ const CreateModal = () => {
 
 ## 다이어그램 페이지에 새로운 Modal을 도입한 팀원 A의 생생 리얼 후기
 ![스크린샷 2022-12-14 오후 9 53 00](https://user-images.githubusercontent.com/39304306/207600388-36f43254-724a-41c1-80c0-32840d12f18d.png)
+
+## 느낀점
 
 ## PR 구경하기
 [FEAT: modal component 분리](https://github.com/boostcampwm-2022/web20-OAO/pull/227)
