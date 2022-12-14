@@ -1,28 +1,48 @@
 ## 현재까지의 상황
+
 ### 다이어그램 뷰 구현 상황
-- 사용자가 추가한 Todo들의 선후관계를 플로우차트 형태로 보여주는 다이어그램 뷰를 구현했다.
+- 사용자가 추가한 Todo들의 선후관계를 플로우차트 형태로 보여주는 다이어그램 뷰를 구
+현했다.
+
 - 다이어그램 뷰의 X축은 전체적인 우선순위 순으로 정렬되고, Y축은 Todo간 선후관계의 위계를 나타낸다. (선후관계가 있다면, 나중에 해야하는 Todo의 Y 위치가 더 크다)
+
 - 토글 버튼을 통해서 다이어그램에 이미 완료된 Todo도 함께 표시할지, 아직 하지 않은 Todo들만 표시할지 결정할 수 있다.
+
 - 앞으로 다이어그램 뷰 내에서도 Todo를 생성, 수정하고, 선후관계도 즉석에서 추가, 제거가 가능한 기능을 추가할 예정이다.
 
 ### 🤔하지만 뭔가 부족한걸...?
+
 ![0 NoAnimation](https://user-images.githubusercontent.com/13706388/207528719-10c6fc90-653a-46db-b1a7-63c92a816437.gif)
+
 - 다이어그램 뷰에 표시되는 Todo의 목록이 바뀔 때 어떤 변화가 일어나는 것인지 알기가 어렵다.
+
 - 지금은 이미 완료된 Todo 표기를 바꿀 때만 이런 트랜지션이 있지만, 다이어그램 뷰 내에서 추가, 삭제, 편집이 가능하다면 어떤 변화가 일어난 것인지 사용자에게 보여주어야 사용자가 자신의 입력 제대로 반영된 것인지 판단하기 쉽다.
+
 - ***다이어그램을 구성하는 Todo Block과 선후관계 vertex들이 다이어그램에 추가되고 삭제될 때 애니메이션 있으면 사용자가 이해하기도 쉽고 미려한 UX를 제공할 수 있을 것이다!***
 
 ## 다이어그램에 애니메이션을 넣어보자
+
 ### 일단 `CSS transition` 옵션부터 넣어보자
+
 ![1 TransitionOnly](https://user-images.githubusercontent.com/13706388/207528748-4a1bb5d0-9738-4649-b701-f222df6b2c92.gif)
+
 - `TodoBlock` 컴포넌트와 `TodoVertex` 컴포넌트의 스타일에 `transition: transform 1s`를 추가했다. 
+
 - 기본적으로 리액트에서 `Array.map`을 통해 생성된 컴포넌트들은 `key`값을 통해서 동일 컴포넌트인지 판별이 되므로, 표시 데이터 변화 전과 후 모두에 존재하는 컴포넌트들은 그 위치가 자연스럽게 트랜지션 애니메이션이 적용되는 것을 확인할 수 있다.
+
 - ***하지만 기존에 없었던 컴포넌트가 생기거나 있었던 컴포넌트가 없어지는 경우, 그냥 추적할 객체 자체가 없었거나 사라지므로 애니메이션 없이 갑자기 Todo Block이나 Vertex가 사라지는 것을 확인할 수 있다.***
 
 ### 생성되고 삭제되는 컴포넌트를 어떻게 추적할 수 있을까?
+
 - **현재 데이터 저장 방식의 문제**
-![State Structure without Animation](https://user-images.githubusercontent.com/13706388/207543896-5e3c6944-0dff-46b0-93ee-4bc9cc2ed2f3.png)
+
+  ![State Structure without Animation](https://user-images.githubusercontent.com/13706388/207543896-5e3c6944-0dff-46b0-93ee-4bc9cc2ed2f3.png)
+
+  - 지금은 
+
 - **변화를 고려한 데이터 저장 방식**
-![State Structure considering Animation](https://user-images.githubusercontent.com/13706388/207543900-1a9792a0-df50-40c6-a4e3-aa00474b237e.png)
+
+  ![State Structure considering Animation](https://user-images.githubusercontent.com/13706388/207543900-1a9792a0-df50-40c6-a4e3-aa00474b237e.png)
 
 
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
