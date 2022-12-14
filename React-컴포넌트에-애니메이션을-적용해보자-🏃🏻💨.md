@@ -48,7 +48,10 @@
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 
 ### 개선 또 개선!
+- **Vertex가 생성 추가될 때, 연관된 Todo를 위치를 추적하도록 하자**
 ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
 ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
+
+- **가끔씩 애니메이션이 스킵되는 문제가 있다?**
 ![5 EditAnimationWithBug](https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif)
 ![6 EditAnimationWithoutBug](https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif)
