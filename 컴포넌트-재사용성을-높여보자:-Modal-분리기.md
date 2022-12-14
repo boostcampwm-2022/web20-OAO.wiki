@@ -53,29 +53,12 @@
 const Modal = ({ modalHeader, action, setIsModalOpen, children }: ModalProps): ReactElement => {
   const modalWrapper = useRef();
 
-  const handleOnConfirm = (): void => {
-    if (modalWrapper.current === undefined) {
-      return;
-    }
-    const inputData = getModalValues(modalWrapper.current);
-    action(inputData, setIsModalOpen);
-  };
+  // 생략
 
   return (
     <OverLay setHasModal={setIsModalOpen}>
       <Wrapper ref={modalWrapper}>
-        <Text text={modalHeader} fontFamily={'SanSerif'} fontSize={'24px'} fontWeight={'600'} />
-        {children}
-        <ButtonWrapper>
-          <Button
-            context={<Text text="취소" color={red} fontWeight={'700'} fontSize={'18px'} />}
-            onClick={() => setIsModalOpen(false)}
-          />
-          <Button
-            context={<Text text="확인" color={blue} fontWeight={'700'} fontSize={'18px'} />}
-            onClick={handleOnConfirm}
-          />
-        </ButtonWrapper>
+        // 생략
       </Wrapper>
     </OverLay>
   );
