@@ -124,15 +124,20 @@
         }, duration);
         resultTransitionData.set(key, { aniState: 'unmount', props: value, timeout });
       ```
-### 구현한 결과를 한번 다이어그램 뷰에 적용해보자
+### 🤗 구현한 결과를 한번 다이어그램 뷰에 적용해보자
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 - 결과물을 다이어그램 뷰에 적용시켜 보았다. 생성, 제거 트랜지션은 단순하게 opacity값만을 조정했다.
 - ***의도한 대로, Todo Block과 Vertex가 생성되고 추가할 때에 뿅 나타나는 것이 아니라 투명도가 변하면서 서서히 나타나고 서서히 없어지게 구현이 잘 되었다!***
 
 ### 개선 또 개선!
 - **Vertex가 생성 추가될 때, 연관된 Todo를 위치를 추적하도록 하자**
-![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
-![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
+  - 위의 영상을 잘 보면, Todo Vertex가 생성되거나 제거될 때에 연결된 Todo Block의 위치는 따라가지 않는 것을 확인할 수 있다. 
+  - 이는 Vertex의 시작점과 도착점이 당시의 Data(Transition Data가 아닌 순수 Data)를 기준으로만 계산되기 때문으로, 이 변화를 적용시켜 주려면, 한단계의 작업이 더 필요하다.
+    - Vertex가 새로 생성되었을 때, `mount` 상태의 초기 시작점/도착점 위치는 ***이전 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 새로 생겼으므로 스스로의 이전 위치는 존재하지 않는다.)
+    - Vertex가 제거 될 때, `unmount` 상태의 초기 시작점/도착점 위치는 ***이후 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 제거될 것이므로 스스로의 이후 위치 정보는 존재하지 않는다.)
+
+  ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
+  ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
 
 - **가끔씩 애니메이션이 스킵되는 문제가 있다?**
 ![5 EditAnimationWithBug](https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif)
