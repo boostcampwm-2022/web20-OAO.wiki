@@ -19,6 +19,10 @@
 - ***하지만 기존에 없었던 컴포넌트가 생기거나 있었던 컴포넌트가 없어지는 경우, 그냥 추적할 객체 자체가 없었거나 사라지므로 애니메이션 없이 갑자기 Todo Block이나 Vertex가 사라지는 것을 확인할 수 있다.***
 
 ### 생성되고 삭제되는 컴포넌트를 어떻게 추적할 수 있을까?
+![Group 27](https://user-images.githubusercontent.com/13706388/207543896-5e3c6944-0dff-46b0-93ee-4bc9cc2ed2f3.png)
+![Group 28](https://user-images.githubusercontent.com/13706388/207543900-1a9792a0-df50-40c6-a4e3-aa00474b237e.png)
+
+
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 ![3 MorePrecisePathAnimation](https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif)
 ![4 EditAnimation](https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif)
