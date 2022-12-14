@@ -42,7 +42,7 @@
   }, [modalType]);
 ```
 - 이러한 EditModal, CreateModal의 상위에 모달이라면 꼭 필요한 기능들을 `<Modal>`로 분리했다.
-  - Style 코드들, Overlay 및 Overlay 클릭 이벤트들
+  - Style, Overlay 및 버튼 클릭 이벤트들
 
 ### 2. 의존성 관리
 > 의존성 관리의 가장 큰 줄기는 불필요한 의존성을 제거하거나 약화시키고, 불가피하게 강하게 의존되는 요소들은 가깝게 두는 것에 있다.
@@ -101,13 +101,15 @@ const CreateModal = () => {
   )
 };
 ```
-
+## 최종 결과
 
 <img width="600" alt="스크린샷 2022-12-14 오후 8 45 51" src="https://user-images.githubusercontent.com/39304306/207586904-178c3adf-16aa-4a85-b8ab-5006609e1b03.png">
 
 
-## 다이어그램 페이지에 새로운 Modal을 도입한 팀원 A의 생생 리얼 후기
+## 다이어그램 페이지에 새로운 Modal을 도입한 팀원 A씨의 생생 리얼 후기
 ![스크린샷 2022-12-14 오후 9 53 00](https://user-images.githubusercontent.com/39304306/207600388-36f43254-724a-41c1-80c0-32840d12f18d.png)
+
+#### 매우 만족하신 것 같아 뿌듯합니다 ^^
 
 ## 느낀점
 
