@@ -46,19 +46,30 @@
 
 ### 실제로 요소 상태 추적 로직을 구현해보자
 - **일단 기존 상태와 새로운 상태를 받아서 요소들의 변화를 추적해보자.**
-  ```
-    const mountData = [...IncomingData].filter(([key]) => !prev.has(key));
-    const idleData = [...IncomingData].filter(([key]) => prev.has(key));
-    const unmountData = [...CurrentData].filter(([key]) => !next.has(key));
+  ```ts
+    const mountData = [...incomingData].filter(([key]) => !currentData.has(key));
+    const idleData = [...incomingData].filter(([key]) => currentData.has(key));
+    const unmountData = [...currentData].filter(([key]) => !incomingData.has(key));
   ```
   - HashMap 구조로 인자로 입력되는 신규 데이터와 기존 데이터를 비교해서 생성되는 요소들, 유지되는 요소들, 제거되는 요소들을 우선 분류해보았다.
 
 - **새로운 변화가 있어도 이전의 변화도 알고는 있어야 한다**
   - 위의 데이터 관리 로직 그림에서는 새로운 변화 (기존 데이터와 신규 데이터의 차이)만을 저장하한다. 하지만 트랜지션이 1초가 걸린다고 한다면 그 사이에 변화가 두 번, 세 번, 심지어 만 번도 일어날 수 있다는 문제가 있다!
-  - 
-  ```
+  - ***따라서 이전에 일어났던 변화도 기억을 해 두어야한다.*** 이전의 변화 상태값을 그대로 두고 사용하고, 신규 변화만을 이전 변화 상태값에 업데이트 하는 방식으로 구현하면 ***이전의 변화가 지워지지않고 유지되고, 같은 요소에 대해 변화 상태가 달라지면 이 역시도 갱신되게 된다.***
 
+  ```ts
+    const resultTransitionData = new Map([...currentTransitionData]);
+    idleData.forEach(([key, value]) => {
+      const target = resultTransitionData.get(key);
+      if (target === undefined) return;
+      resultTransitionData.set(key, { ...target, props: value });
+    });
   ```
+  - 위의 코드처럼, 기존의 데이터를 우선 변화 상태를 얕은 복사를 하고, (`idle=불변`인 요소들에 대해서는 기존 값을 그대로 복사해주도록 했다.)
+  
+- **언젠가 변화 상태가 스스로 변해야 한다**
+  - 요소가 `mount=생성` 변화상태이거나, `unmount=제거` 변화상태라면 입력 데이터의 변화가 없어도 언젠가 트랜지션이 완료되면 스스로 상태를 `idle=불변`으로 업데이트 하거나, 스스로를 전체 상태리스트에서 제거해야한다.
+
 ![2 Animation](https://user-images.githubusercontent.com/13706388/207528777-24f2df21-202b-4117-9fbd-c4b67249ee17.gif)
 
 ### 개선 또 개선!
