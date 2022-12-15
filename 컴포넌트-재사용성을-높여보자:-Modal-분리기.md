@@ -85,7 +85,7 @@ const CreateModal = () => {
 };
 ```
 ## 최종 결과
-
+- 하나의 파일이 총 5개의 파일로 분리되어 모달 로직, 비즈니스 로직, 스타일으로 나누어 분리하게 됨.
 <img width="600" alt="스크린샷 2022-12-14 오후 8 45 51" src="https://user-images.githubusercontent.com/39304306/207586904-178c3adf-16aa-4a85-b8ab-5006609e1b03.png">
 
 
@@ -95,6 +95,9 @@ const CreateModal = () => {
 #### 매우 만족하신 것 같아 뿌듯합니다 ^^
 
 ## 느낀점
+- Modal이라는 공용 컴포넌트를 만든 덕분에 추상화, 분리, 재사용 등 측면에서 많은 것을 배울 수 있었다.
+- 다만, 비즈니스 로직 자체, 특히 validation check하는 부분은 edit과 create가 여전히 같이 사용하고 완전히 분리해내지 못해서 이를 함수 단위로 쪼개면 더 좋을 것 같다는 피드백을 받았다.!!
+
 
 ## PR 구경하기
 [FEAT: modal component 분리](https://github.com/boostcampwm-2022/web20-OAO/pull/227)
