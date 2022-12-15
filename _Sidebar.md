@@ -105,7 +105,7 @@
 </a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EB%86%92%EC%97%AC%EB%B3%B4%EC%9E%90:-Modal-%EB%B6%84%EB%A6%AC%EA%B8%B0">컴포넌트 재사용성을 높여보자: Modal 분리기</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EB%86%92%EC%97%AC%EB%B3%B4%EC%9E%90:-Modal-%EB%B6%84%EB%A6%AC%EA%B8%B0">컴포넌트 재사용성을 높여보자: Modal 분리기 🌹</a>
   </li>
 </ul>
 
