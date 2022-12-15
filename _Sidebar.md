@@ -212,5 +212,8 @@
     <li>
       <a href="https://docs.google.com/presentation/d/1bw2L5l2g8-6gG5Nft-bgKwaiqX_7fiK05D6e-FKNN0M/edit?usp=sharing">5주차</a>
     </li>
+    <li>
+      <a href="https://docs.google.com/presentation/d/1EOlezUcf5cvnuV3BZdZlwBg_-8RM4n2SktP8ZJMUW7U/edit#slide=id.g1b8db11df8d_0_65">6주차</a>
+    </li>
   </ul>
 </details>
