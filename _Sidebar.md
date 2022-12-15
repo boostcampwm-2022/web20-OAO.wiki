@@ -104,6 +104,9 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/React-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%B4%EB%B3%B4%EC%9E%90-%F0%9F%8F%83%F0%9F%8F%BB%F0%9F%92%A8">React 컴포넌트에 애니메이션을 적용해보자 🏃🏻💨
 </a>
   </li>
+  <li>
+    <a href="">컴포넌트 재사용성을 높여보자: Modal 분리기</a>
+  </li>
 </ul>
 
 <h2>🔥 Trouble-Shooting</h2>
