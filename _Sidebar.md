@@ -46,11 +46,6 @@
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a>
     </li>
   </ul>
-<h2>🖥 개발 의사 결정</h2>
-<ul>
-  <li></li>
-</ul>
-
 <h2>🐾 개발 일지</h2>
 <ul>
   <li>
@@ -107,32 +102,6 @@
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EB%86%92%EC%97%AC%EB%B3%B4%EC%9E%90:-Modal-%EB%B6%84%EB%A6%AC%EA%B8%B0">컴포넌트 재사용성을 높여보자: Modal 분리기 🌹</a>
   </li>
-</ul>
-
-<h2>🔥 Trouble-Shooting</h2>
-<details>
-  <summary>
-    🌐 Back-End
-  </summary>
-  <ul>
-    <li>
-      <a href=""></a>
-    </li>
-  </ul>
-</details>
-<details>
-  <summary>
-    🎨 Front-End
-  </summary>
-  <ul>
-    <li>
-      <a href=""></a>
-    </li>
-  </ul>
-</details>
-<h2>📖 Study</h2>
-<ul>
-  <li>Typescript</li>
 </ul>
 <h2>🥑 그룹활동</h2>
 <details>
