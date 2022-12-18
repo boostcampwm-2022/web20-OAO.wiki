@@ -60,6 +60,16 @@ node에서 기본으로 제공해주는 path모듈의 resolve를 사용해주어
 ```
 typescript는 컴파일단계에서 에러를 검출하는데, alias에 대한 설명을 말해주지 않는다면 해당하는 모듈을 찾을 수 없다고 에러를 뱉는다. 그까이꺼 typescript의 configuration에서도 알려주면 해결된다.
 
+# 🚨주의 : 더 깊은 경로 일 수록 상단에 넣어주세요🚨
+
+<img width="823" alt="스크린샷 2022-12-18 오후 11 33 21" src="https://user-images.githubusercontent.com/97649363/208304064-cd699d43-9bd4-4b36-a649-3b4ea3013b4d.png">
+
+해당 글을 작성한 이후, VSCode에서 모듈 자동완성 기능이 정상 작동하지 않는 것을 확인했다... `src/components` 경로에 해당한다면 `@components` alias가 떠야하는데 `@`가 떠버린 것이다! VSCode는 `tsconfig.json`의 paths의 위부터 탐색해 맞는 경로가 있다면 바로 추천해준다. 현재 `tsconfig.json`의 최상단에 `src`경로를 가진 `@`가 있었기에 더 깊은 경로가 있어도 `@`로 처리해버렸던 것이다.
+
+<img width="714" alt="스크린샷 2022-12-18 오후 11 30 29" src="https://user-images.githubusercontent.com/97649363/208303942-729bc121-dfd0-4aa4-a291-ce2629954bf0.png">
+
+따라서  depth가 깊은 alias를 상단으로 올려주었다.
+
 # 최종 경로 모습
 <img width="399" alt="스크린샷 2022-11-28 오전 1 18 26" src="https://user-images.githubusercontent.com/97649363/204145864-7e482384-0b10-4e41-a24e-3adc02f983a1.png">
 
