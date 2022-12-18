@@ -135,7 +135,7 @@
     - Vertex가 새로 생성되었을 때, `mount` 상태의 초기 시작점/도착점 위치는 ***이전 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 새로 생겼으므로 스스로의 이전 위치는 존재하지 않는다.)
     - Vertex가 제거 될 때, `unmount` 상태의 초기 시작점/도착점 위치는 ***이후 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 제거될 것이므로 스스로의 이후 위치 정보는 존재하지 않는다.)
 
-  <div align-"center">
+  <div align="center">
     <img src="https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif" width="45%"/>
     <img src="https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif" width="45%"/>
   </div>
