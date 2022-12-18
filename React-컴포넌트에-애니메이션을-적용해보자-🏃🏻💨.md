@@ -136,8 +136,8 @@
     - Vertex가 제거 될 때, `unmount` 상태의 초기 시작점/도착점 위치는 ***이후 상태*** Todo Block을 참조해서 계산되어야 한다. (Vertex가 제거될 것이므로 스스로의 이후 위치 정보는 존재하지 않는다.)
 
   <div style="text-align: center;">
-    <img src="https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif" width=400/>
-    <img src="https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif" width=400/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528784-0ec7d39f-4adf-4c9e-bf48-9f76cf7f1c1a.gif" width="45%"/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528794-7e0b1997-3ccd-45f7-a225-791d2bd1b02b.gif" width="45%"/>
   </div>
 
   - ***Vertex가 자신만의 정보뿐만 아니라 Todo Block의 정보까지 참조하도록 코드를 수정하니, Vertex가 생성, 삭제 시에도 자신과 연관된 Todo Block을 잘 쫓아다니는 것을 확인할 수 있다!***
@@ -163,6 +163,6 @@
       - 결과적으로는 이 방법을 채택해서 약 50ms정도의 최소 지연시간을 주었고, 아래의 두번째 영상처럼 트랜지션이 스킵되지 않게 되었다.
       
   <div style="text-align: center;">
-    <img src="https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif" width="50%"/>
-    <img src="https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif" width="50%"/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif" width="45%"/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif" width="45%"/>
   </div>
