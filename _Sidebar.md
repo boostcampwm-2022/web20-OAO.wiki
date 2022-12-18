@@ -52,9 +52,6 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Issue-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Github Issue 똑똑하게 사용하기</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Github-Project-%EB%98%91%EB%98%91%ED%95%98%EA%B2%8C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0%3F">Github Project 똑똑하게 관리하기</a>
-  </li>
-  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%94%A5-CI-CD-%EC%A0%81%EC%9A%A9%EA%B8%B0-with-release-%EC%9E%90%EB%8F%99%ED%99%94-%F0%9F%94%A5">OAO! CI CD 적용기 with release 자동화</a>
   </li>
   <li>
