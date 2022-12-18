@@ -10,9 +10,6 @@
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">우리팀 컨벤션</a>
     </li>
     <li>
-      <a href="https://windy-armchair-4e7.notion.site/500-58d81f4f11da40f0a3631b09cac6d368">우리팀 노션</a>
-    </li>
-    <li>
       <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99-%EA%B0%80%EC%9D%B4%EB%93%9C">개발 규칙 가이드</a>
     </li>
   </ul>
