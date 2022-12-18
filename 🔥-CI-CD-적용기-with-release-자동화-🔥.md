@@ -3,7 +3,7 @@
 [typescript + jest codecov 적용 사전 테스트](https://kumsil1006.tistory.com/43)
 
 ### 도입 배경
-그룹 프로젝트에서 애자일 방법론을 적용했고, 애자일 방법론을 채택했기 때문에 앞으로 release가 최소 2회 남아있었다. 그래서 **테스트 코드 coverage에 대한 검증을** 하고 싶었다.
+그룹 프로젝트에서 애자일 방법론을 적용했기 때문에 앞으로 release가 최소 2회 남아있었다. 그래서 **테스트 코드 coverage에 대한 검증을** 하고 싶었다.
 
 codecov는 PR Review를 진행할 때마다 _해당 PR이 code coverage를 얼마나 만족했는지 시각적으로 확인_할 수 있다는 점이 가장 매력적이었던 것 같다.
 
