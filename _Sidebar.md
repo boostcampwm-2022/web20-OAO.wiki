@@ -55,28 +55,28 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%F0%9F%94%A5-CI-CD-%EC%A0%81%EC%9A%A9%EA%B8%B0-with-release-%EC%9E%90%EB%8F%99%ED%99%94-%F0%9F%94%A5">OAO! CI CD 적용기 with release 자동화</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/useNavigate%EB%A5%BC-%EC%B6%94%EA%B0%80%ED%95%9C-%EC%88%9C%EA%B0%84-%EB%A6%AC%EB%A0%8C%EB%8D%94-%EB%B2%94%EC%9C%84%EA%B0%80-%ED%99%95%EC%9E%A5%EB%90%9C-%EA%B1%B4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC..">useNavigate를 추가한 순간 리렌더 범위가 확장된 건에 대하여</a>
-  </li>
-  <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-(by-%EC%B5%9C%EC%A0%81%ED%99%94%EB%AC%B4%EC%83%88)">렌더링 범위 최적화에 대하여 (by 최적화무새)</a>
-  </li>
-  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/ESM-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%93%B0%EA%B8%B0(%EC%B6%94%ED%9B%84-%EB%B6%84%EB%A6%AC%ED%95%A0-%EC%98%88%EC%A0%95)">매번 다른 import문</a>
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%AA%BB%EC%83%9D%EA%B8%B4-%EC%83%81%EB%8C%80%EA%B2%BD%EB%A1%9C%EC%97%90%EC%84%9C-%EA%B0%84zlzl%EC%A1%B4-%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C%EB%A1%9C%F0%9F%98%8E">못생긴 상대경로에서 간zlzl존 절대경로로😎</a>
   </li>
-    <li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API-%EA%B0%9C%EB%B0%9C%EA%B8%B0">TodoList API 개발기</a>
   </li>
   <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%EC%9C%BC%EB%A1%9C-DB%EB%A5%BC-%EB%B0%94%EA%BF%94%EB%B3%B4%EC%9E%90">의존성 주입으로 DB를 바꿔보자</a>
   </li>
   <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/useNavigate%EB%A5%BC-%EC%B6%94%EA%B0%80%ED%95%9C-%EC%88%9C%EA%B0%84-%EB%A6%AC%EB%A0%8C%EB%8D%94-%EB%B2%94%EC%9C%84%EA%B0%80-%ED%99%95%EC%9E%A5%EB%90%9C-%EA%B1%B4%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC..">렌더링 최적화 서막: useNavigate를 추가한 순간 리렌더 범위가 확장된 건에 대하여</a>
+  </li>
+  <li>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-(by-%EC%B5%9C%EC%A0%81%ED%99%94%EB%AC%B4%EC%83%88)">렌더링 최적화 1탄: 렌더링 범위에 대하여 (by 최적화무새)</a>
+  </li>
+  <li>
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94-2%ED%83%84:-%EC%9E%98%EB%AA%BB%EB%90%9C-custom-hook-%EC%82%AC%EC%9A%A9,,-%EC%A0%84%EC%B2%B4-%EB%A6%AC%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%84-%EB%B6%80%EB%A5%B4%EB%8B%A4,,">렌더링 최적화 2탄: 잘못된 custom hook 사용,, 전체 리렌더링을 부르다,,</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Todo-%EC%83%81%EC%84%B8-%EC%A2%80-%EB%B4%A4%EB%8B%A4%EA%B3%A0-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%84%EC%B2%B4%EA%B0%80-%EC%9E%AC%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%90%98%EB%8A%94%EA%B1%B4%EC%9D%84-%EA%B3%A0%EC%B9%98%EA%B8%B0%F0%9F%98%8C">Todo 상세 좀 봤다고 테이블 전체가 재렌더링 되는건을 고치기😌
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/Todo-%EC%83%81%EC%84%B8-%EC%A2%80-%EB%B4%A4%EB%8B%A4%EA%B3%A0-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%84%EC%B2%B4%EA%B0%80-%EC%9E%AC%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%90%98%EB%8A%94%EA%B1%B4%EC%9D%84-%EA%B3%A0%EC%B9%98%EA%B8%B0%F0%9F%98%8C">렌더링 최적화 3탄: Todo 상세 좀 봤다고 테이블 전체가 재렌더링 되는건을 고치기😌
 </a>
   </li>
   <li>
@@ -91,6 +91,11 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EB%86%92%EC%97%AC%EB%B3%B4%EC%9E%90:-Modal-%EB%B6%84%EB%A6%AC%EA%B8%B0">컴포넌트 재사용성을 높여보자: Modal 분리기 🌹</a>
   </li>
 </ul>
+<!--
+   <h3>렌더링 최적화</h3>
+    <ul>
+      <li></li>
+    </ul> --!>
 <h2>🥑 그룹활동</h2>
 <details>
   <summary>
