@@ -34,13 +34,7 @@
       <a href="https://docs.google.com/spreadsheets/d/1IsMoLRbD9a499RHvGCJFB5nYUGpIubCbo0_lI6JONGU/edit#gid=0">백로그</a>
     </li>
     <li>
-      <a href="">API</a>
-    </li>
-    <li>
       <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/TodoList-API">TodoList API</a>
-    </li>
-    <li>
-      <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/ERD">ERD</a>
     </li>
     <li>
       <a href="https://github.com/boostcampwm-2022/web20-vita500/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a>
