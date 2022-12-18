@@ -1,5 +1,3 @@
-[개발 환경 설정 notion](https://windy-armchair-4e7.notion.site/3d6913f269e74b458cf4cedfa976ff93)
-
 # 💡 React-Typescript 프로젝트 생성
 
 ```bash
@@ -115,51 +113,37 @@ JavaScript
 ❯ yarn
 ```
 
-## ✔️ airbnb eslint
+## ✔️ standard eslint
 
-[[eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb)](https://www.npmjs.com/package/eslint-config-airbnb)
-
-```bash
-npx install-peerdeps --dev eslint-config-airbnb
-
-It seems as if you are using Yarn. Would you like to use Yarn for the installation? (y/n)
-=> y
-```
-
-[[eslint-config-airbnb-typescript](https://www.npmjs.com/package/eslint-config-airbnb-typescript)](https://www.npmjs.com/package/eslint-config-airbnb-typescript)
+[yarn : eslint-config-standard-with-typescript](https://yarnpkg.com/package/eslint-config-standard-with-typescript)
 
 ```bash
-yarn add -D eslint-config-airbnb-typescript
+yarn add eslint-config-standard-with-typescript
 ```
+
 
 ### `.eslintrc.cjs`
 
-- **root 추가**
-    - oao 작업영역에서 lint 사용을 위해서 `"root": true` 추가
 - **extends** : *순서유의*
-    - `"airbnb"`, `"airbnb-typescript"`, `"airbnb/hooks"`추가
+    - `standard-with-typescript` 추가
     - `"eslint:recommended"`를 제거
 - **parserOptions**
-    - `tsconfigRootDir: __dirname`, // 추가
+    - `tsconfigRootDir: __dirname` 추가
     - `project: "./tsconfig.json"`를 추가
 - **rules**
     - `indent: ["error", 2]`4에서 2로 수정
 
-```json
+```cjs
 // .eslintrc.cjs
 module.exports = {
-  root: true, // 추가
   env: {
     browser: true,
     es2021: true,
   },
   extends: [
-    "airbnb", // 추가
-    "airbnb-typescript", // 추가
-    "airbnb/hooks", // 추가
 // **** 삭제 "eslint:recommended" ****
     "plugin:react/recommended",
-    "plugin:@typescript-eslint/recommended",
+    "standard-with-typescript", // 추가
   ],
   overrides: [],
   parser: "@typescript-eslint/parser",
@@ -169,7 +153,7 @@ module.exports = {
     tsconfigRootDir: __dirname, // 추가
     project: "./tsconfig.json", // 추가
   },
-  plugins: ["react", "@typescript-eslint"],
+  plugins: ["react"],
   rules: {
     indent: ["error", 2], // 4에서 2로 수정
     "linebreak-style": "off",
@@ -217,7 +201,7 @@ yarn add -D prettier eslint-config-prettier eslint-plugin-prettier
 
 ### `.prettierrc.cjs` 파일 생성 및 수정
 
-[[Configuration File · Prettier](https://prettier.io/docs/en/configuration.html)](https://prettier.io/docs/en/configuration.html)
+[Configuration File · Prettier](https://prettier.io/docs/en/configuration.html)
 
 ```jsx
 //.prettierrc.cjs custom
@@ -238,41 +222,34 @@ module.exports = {
 ### `.eslintrc.cjs`
 
 - **plugins**에 `'prettier'` 추가
-- **extends**에 `'plugin:@prettier/recommended'` 추가
+- **extends**에 `'plugin:prettier/recommended'` 추가
 - **rules** custom
 
 ```jsx
 // .eslintrc.cjs
 module.exports = {
-  root: true,
   env: {
     browser: true,
     es2021: true,
   },
-  extends: [
-    'airbnb',
-    'airbnb-typescript',
-    'airbnb/hooks',
-    'plugin:react/recommended',
-    'plugin:@typescript-eslint/recommended',
-    'plugin:prettier/recommended', // 추가
-  ],
+  extends: ['plugin:react/recommended', 'standard-with-typescript', 'plugin:prettier/recommended'], // 추가
   overrides: [],
   parser: '@typescript-eslint/parser',
-	parserOptions: {
+  parserOptions: {
     project: './tsconfig.json',
     tsconfigRootDir: __dirname,
+    ecmaVersion: 'latest',
     sourceType: 'module',
   },
-plugins: ['react', '@typescript-eslint', 'prettier'], // 추가
-rules: {
-  indent: ['error', 2],
-  'linebreak-style': 'off',
-  quotes: ['error', 'single'],
-  semi: ['error', 'always'],
-  'react/react-in-jsx-scope': 0,
-  'prettier/prettier': ['error', { endOfLine: 'auto' }],
-}, // custom
+  plugins: ['react', 'prettier'], // 추가 
+  rules: {
+    indent: ['error', 2],
+    'linebreak-style': 'off',
+    quotes: ['error', 'single'],
+    semi: ['error', 'always'],
+    'react/react-in-jsx-scope': 0,
+    'prettier/prettier': ['error', { endOfLine: 'auto' }],
+  },
 };
 ```
 
@@ -396,21 +373,24 @@ yarn ts-jest config:init
     "@types/jest": "^29.2.3",
     "@types/react": "^18.0.24",
     "@types/react-dom": "^18.0.8",
-    "@typescript-eslint/eslint-plugin": "^5.43.0",
+    "@typescript-eslint/eslint-plugin": "^5.0.0",
     "@typescript-eslint/parser": "^5.43.0",
     "@vitejs/plugin-react": "^2.2.0",
-    "eslint": "^8.2.0",
-    "eslint-config-airbnb": "19.0.4",
-    "eslint-config-airbnb-typescript": "^17.0.0",
+    "eslint": "^8.0.1",
     "eslint-config-prettier": "^8.5.0",
-    "eslint-plugin-import": "^2.25.3",
+    "eslint-config-standard-with-typescript": "^23.0.0",
+    "eslint-plugin-import": "^2.25.2",
     "eslint-plugin-jsx-a11y": "^6.5.1",
+    "eslint-plugin-n": "^15.0.0",
     "eslint-plugin-prettier": "^4.2.1",
-    "eslint-plugin-react": "^7.31.10",
+    "eslint-plugin-promise": "^6.0.0",
+    "eslint-plugin-react": "^7.31.11",
     "eslint-plugin-react-hooks": "^4.3.0",
     "jest": "^29.3.1",
+    "jest-junit": "^15.0.0",
     "prettier": "^2.7.1",
     "ts-jest": "^29.0.3",
+    "ts-node": "^10.9.1",
     "typescript": "*",
     "vite": "^3.2.3"
   }
@@ -436,7 +416,20 @@ yarn ts-jest config:init
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@repository/*": ["src/core/repository/*"],
+      "@todo/*": ["src/core/todo/*"],
+      "@components/*": ["src/components/*"],
+      "@container/*": ["src/container/*"],
+      "@core/*": ["src/core/*"],
+      "@images/*": ["src/images/*"],
+      "@page/*": ["src/page/*"],
+      "@util/*": ["src/util/*"],
+      "@hooks/*": ["src/hooks/*"],
+      "@": ["src/*"],
+    }
   },
   "include": [".eslintrc.cjs", "src", "jest.config.cjs"],
   "references": [{ "path": "./tsconfig.node.json" }]
@@ -461,27 +454,20 @@ yarn ts-jest config:init
 
 ```jsx
 module.exports = {
-  root: true,
   env: {
     browser: true,
     es2021: true,
   },
-  extends: [
-    'airbnb',
-    'airbnb-typescript',
-    'airbnb/hooks',
-    'plugin:react/recommended',
-    'plugin:@typescript-eslint/recommended',
-    'plugin:prettier/recommended',
-  ],
+  extends: ['plugin:react/recommended', 'standard-with-typescript', 'plugin:prettier/recommended'],
   overrides: [],
   parser: '@typescript-eslint/parser',
   parserOptions: {
     project: './tsconfig.json',
     tsconfigRootDir: __dirname,
+    ecmaVersion: 'latest',
     sourceType: 'module',
   },
-  plugins: ['react', '@typescript-eslint', 'prettier'],
+  plugins: ['react', 'prettier'],
   rules: {
     indent: ['error', 2],
     'linebreak-style': 'off',
@@ -522,7 +508,9 @@ module.exports = {
 
 
 ***
-
+## eslint 설정 standard 이전 airbnb로 설정했을때 환경설정
+[개발 환경 설정 notion](https://windy-armchair-4e7.notion.site/3d6913f269e74b458cf4cedfa976ff93)
+## [standard로 바꾼 PR](https://github.com/boostcampwm-2022/web20-OAO/pull/70/files#diff-1846122c2c83a486a3693f7966aa522c34cf489f674185c4da0d9221683fd81f)
 
 ## 선행학습자료
 ### Package Manager
