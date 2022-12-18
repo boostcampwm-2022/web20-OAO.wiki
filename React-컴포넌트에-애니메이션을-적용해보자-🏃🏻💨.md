@@ -163,6 +163,6 @@
       - 결과적으로는 이 방법을 채택해서 약 50ms정도의 최소 지연시간을 주었고, 아래의 두번째 영상처럼 트랜지션이 스킵되지 않게 되었다.
       
   <div style="text-align: center;">
-    <img src="https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif" width=400/>
-    <img src="https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif" width=400/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528797-17131985-a740-4cd6-bd32-1c72ea5aaf40.gif" width="50%"/>
+    <img src="https://user-images.githubusercontent.com/13706388/207528806-b897e1d7-5b8e-474f-ba70-a998c3ae2d7c.gif" width="50%"/>
   </div>
