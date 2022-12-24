@@ -92,7 +92,7 @@
     <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%9E%AC%EC%82%AC%EC%9A%A9%EC%84%B1%EC%9D%84-%EB%86%92%EC%97%AC%EB%B3%B4%EC%9E%90:-Modal-%EB%B6%84%EB%A6%AC%EA%B8%B0">컴포넌트 재사용성을 높여보자: Modal 분리기 🌹</a>
   </li>
   <li>
-    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A8%BC%EC%A0%80-%ED%95%A0-%EC%9D%BC%EA%B3%BC-%EC%9D%B4%EC%96%B4%EC%84%9C-%ED%95%A0-%EC%9D%BC%EC%9D%84-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1%EC%9C%BC%EB%A1%9C-%EC%B6%94%EA%B0%80%ED%95%B4%EB%B3%B4%EC%9E%90-%F0%9F%98%8C">먼저 할 일과 이어서 할 일을 자동완성으로 추가해보자 😌</a>
+    <a href="https://github.com/boostcampwm-2022/web20-OAO/wiki/%EB%A8%BC%EC%A0%80-%ED%95%A0-%EC%9D%BC%EA%B3%BC-%EC%9D%B4%EC%96%B4%EC%84%9C-%ED%95%A0-%EC%9D%BC%EC%9D%84-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1%EC%9C%BC%EB%A1%9C-%EC%B6%94%EA%B0%80%ED%95%B4%EB%B3%B4%EC%9E%90-%F0%9F%98%8C">먼저 할 일과 이어서 할 일을 자동완성으로 추가하자!</a>
   </li>
 </ul>
 <!--
