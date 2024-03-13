@@ -17,7 +17,6 @@
 
 ## ⭐️ 배포 주소
 
-- dev: http://27.96.131.169/
 - production: https://www.oneatonce.com/
 
 ## 🔥 프로젝트 소개
